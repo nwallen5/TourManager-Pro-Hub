@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TourManager Pro Hub</title>
+<script>
+  if (localStorage.getItem('tmph_theme') === 'light') {
+    document.documentElement.classList.remove('dark');
+  }
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script>
+  tailwind.config = { darkMode: 'class' }
+</script>
+<style>
+  html.dark {
+    --bg: #020617;
+    --surface: rgba(15,23,42,0.6);
+    --surface-solid: #0f172a;
+    --surface-2: #1e293b;
+    --border: #1e293b;
+    --border-strong: #334155;
+    --text-heading: #f1f5f9;
+    --text-body: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-faint: #64748b;
+    --scrollbar-track: #0f172a;
+    --scrollbar-thumb: #334155;
+    --scrollbar-thumb-hover: #475569;
+  }
+  html:not(.dark) {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-solid: #f1f5f9;
+    --surface-2: #e2e8f0;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text-heading: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --text-faint: #94a3b8;
+    --scrollbar-track: #f1f5f9;
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-thumb-hover: #94a3b8;
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 6px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+  [x-cloak] { display: none !important; }
+
+  /* Accent-color contrast fixes for light mode (these tones are tuned for dark backgrounds by default) */
+  html:not(.dark) .text-sky-300, html:not(.dark) .text-sky-200 { color: #0369a1 !important; }
+  html:not(.dark) .text-emerald-300 { color: #047857 !important; }
+  html:not(.dark) .text-emerald-400 { color: #059669 !important; }
+  html:not(.dark) .text-indigo-300, html:not(.dark) .text-indigo-200 { color: #4338ca !important; }
+  html:not(.dark) .text-amber-300 { color: #b45309 !important; }
+  html:not(.dark) .text-violet-300 { color: #6d28d9 !important; }
+  html:not(.dark) .text-violet-200\/80 { color: #5b21b6 !important; }
+  html:not(.dark) .text-teal-300, html:not(.dark) .text-teal-400 { color: #0f766e !important; }
+  html:not(.dark) .text-rose-300, html:not(.dark) .text-rose-400 { color: #be123c !important; }
+  html:not(.dark) .text-fuchsia-300 { color: #a21caf !important; }
+</style>
+</head>
+<body class="bg-[var(--bg)] text-[var(--text-body)] antialiased transition-colors duration-200">
+<div x-data="app()" x-init="init()" class="flex min-h-screen">
+
+  <!-- SIDEBAR -->
+  <aside class="w-72 shrink-0 border-r border-[var(--border)] bg-[var(--surface)] flex flex-col fixed inset-y-0 left-0">
+    <div class="px-5 py-6 border-b border-[var(--border)]">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <h1 class="text-lg font-bold text-[var(--text-heading)] tracking-tight">TourManager <span class="text-emerald-400">Pro</span> Hub</h1>
+          <p class="text-xs text-[var(--text-muted)] mt-1">From hospital ops to the tour bus</p>
+        </div>
+        <button
+          @click="toggleTheme()"
+          class="shrink-0 w-8 h-8 rounded-lg border border-[var(--border-strong)] flex items-center justify-center text-sm hover:bg-[var(--surface-2)] transition"
+          :title="darkMode ? 'Switch to light mode' : 'Switch to dark mode'"
+        >
+          <span x-text="darkMode ? '☀️' : '🌙'"></span>
+        </button>
+      </div>
+      <div class="mt-4">
+        <div class="flex items-center justify-between text-[11px] text-[var(--text-muted)] mb-1">
+          <span>Course progress</span>
+          <span x-text="completed.length + ' / ' + modules.length"></span>
+        </div>
+        <div class="w-full h-1.5 rounded-full bg-[var(--surface-2)] overflow-hidden">
+          <div class="h-full bg-emerald-500 transition-all" :style="'width: ' + (modules.length ? (completed.length / modules.length * 100) : 0) + '%'"></div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-6">
+      <div>
+        <p class="px-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Learning Modules</p>
+        <div class="space-y-1">
+          <template x-for="mod in modules" :key="mod.id">
+            <button
+              @click="view='module'; activeModuleId = mod.id"
+              class="w-full text-left px-3 py-2 rounded-lg text-sm flex items-center gap-2 transition"
+              :class="(view==='module' && activeModuleId===mod.id) ? 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/30' : 'text-[var(--text-body)] hover:bg-[var(--surface-2)] border border-transparent'"
+            >
+              <span class="inline-flex items-center justify-center w-5 h-5 rounded text-[10px] font-bold shrink-0"
+                    :class="completed.includes(mod.id) ? 'bg-emerald-500 text-slate-950' : 'bg-[var(--surface-2)] text-[var(--text-muted)]'"
+                    x-text="completed.includes(mod.id) ? '✓' : mod.number"></span>
+              <span x-text="mod.title" class="leading-tight"></span>
+            </button>
+          </template>
+        </div>
+      </div>
+
+      <div>
+        <p class="px-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">Mentor Chat</p>
+        <button @click="view='chat'" class="w-full text-left px-3 py-2 rounded-lg text-sm transition"
+          :class="view==='chat' ? 'bg-amber-500/10 text-amber-300 border border-amber-500/30' : 'text-[var(--text-body)] hover:bg-[var(--surface-2)] border border-transparent'">
+          🎤 Ask a Tour Manager
+        </button>
+      </div>
+    </nav>
+
+    <div class="px-4 py-4 border-t border-[var(--border)] text-[11px] text-[var(--text-faint)]">
+      Runs 100% locally · no data leaves your machine
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="ml-72 flex-1 min-h-screen">
+
+    <!-- MODULE VIEW -->
+    <template x-if="view==='module'">
+      <div class="max-w-4xl mx-auto px-8 py-10" x-cloak>
+        <template x-for="mod in modules" :key="mod.id">
+          <div x-show="activeModuleId===mod.id">
+            <div class="mb-8">
+              <p class="text-emerald-400 text-xs font-semibold uppercase tracking-wider mb-1">Module <span x-text="mod.number"></span> of <span x-text="modules.length"></span></p>
+              <h2 class="text-3xl font-bold text-[var(--text-heading)]" x-text="mod.title"></h2>
+              <p class="text-[var(--text-muted)] mt-2" x-text="mod.subtitle"></p>
+            </div>
+
+            <!-- Chapter intro -->
+            <div class="mb-8 space-y-4">
+              <template x-for="(para, pidx) in mod.intro" :key="'intro-'+pidx">
+                <p class="text-[var(--text-body)] leading-relaxed border-l-2 border-emerald-500/40 pl-4" x-text="para"></p>
+              </template>
+            </div>
+
+            <!-- Learning objectives -->
+            <div class="mb-10 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5">
+              <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] font-semibold mb-3">By the end of this chapter, you will be able to:</p>
+              <ul class="space-y-2">
+                <template x-for="(obj, oidx) in mod.learning_objectives" :key="'obj-'+oidx">
+                  <li class="flex gap-2 text-sm text-[var(--text-body)]">
+                    <span class="text-emerald-400 shrink-0">→</span>
+                    <span x-text="obj"></span>
+                  </li>
+                </template>
+              </ul>
+            </div>
+
+            <!-- Chapter video -->
+            <div class="mb-10 rounded-xl border border-rose-500/30 bg-rose-500/[0.05] p-5">
+              <p class="text-rose-300 font-semibold text-xs uppercase tracking-wider mb-3 flex items-center gap-2">
+                <span>🎬</span> Watch: <span x-text="mod.video.title"></span>
+              </p>
+              <div class="relative w-full rounded-lg overflow-hidden border border-[var(--border)]" style="padding-top: 56.25%;">
+                <iframe
+                  class="absolute inset-0 w-full h-full"
+                  :src="'https://www.youtube.com/embed/' + mod.video.youtube_id"
+                  title="Module video"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              </div>
+              <p class="text-xs text-[var(--text-muted)] mt-3" x-text="mod.video.description"></p>
+            </div>
+
+            <div class="space-y-10">
+              <template x-for="section in mod.sections" :key="section.heading">
+                <div class="border-t border-[var(--border)] pt-8 first:border-t-0 first:pt-0">
+                  <h3 class="text-xl font-semibold text-[var(--text-heading)] mb-3" x-text="section.heading"></h3>
+                  <template x-for="(para, bidx) in section.body" :key="'body-'+bidx">
+                    <p class="text-[var(--text-body)] leading-relaxed mb-4" x-text="para"></p>
+                  </template>
+                  <p class="text-[11px] text-[var(--text-faint)] italic mb-5">— <span x-text="section.citation"></span></p>
+
+                  <div class="rounded-xl border border-sky-500/30 bg-sky-500/[0.06] p-4 mb-4">
+                    <p class="text-sky-300 font-semibold text-xs uppercase tracking-wider mb-3 flex items-center gap-2">
+                      <span>🎧</span> Industry Jargon
+                    </p>
+                    <dl class="space-y-2">
+                      <template x-for="j in section.jargon" :key="j.term">
+                        <div class="text-sm">
+                          <dt class="inline font-semibold text-sky-200" x-text="j.term + ': '"></dt>
+                          <dd class="inline text-[var(--text-body)]" x-text="j.definition"></dd>
+                        </div>
+                      </template>
+                    </dl>
+                  </div>
+
+                  <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/[0.06] p-4 mb-4">
+                    <p class="text-emerald-300 font-semibold text-xs uppercase tracking-wider mb-2 flex items-center gap-2">
+                      <span>💡</span> Pro-Tip
+                    </p>
+                    <p class="text-sm text-[var(--text-body)]" x-text="section.protip"></p>
+                  </div>
+
+                  <div class="rounded-xl border border-fuchsia-500/30 bg-fuchsia-500/[0.06] p-4">
+                    <p class="text-fuchsia-300 font-semibold text-xs uppercase tracking-wider mb-2 flex items-center gap-2">
+                      <span>🏥</span> Hospitality Parallel: Your Superpower
+                    </p>
+                    <p class="text-sm text-[var(--text-body)]" x-text="section.hospitality_parallel"></p>
+                  </div>
+                </div>
+              </template>
+            </div>
+
+            <!-- Case study -->
+            <div class="mt-10 rounded-2xl border border-violet-500/30 bg-violet-500/[0.05] p-6">
+              <p class="text-violet-300 font-semibold text-xs uppercase tracking-wider mb-1 flex items-center gap-2">
+                <span>📖</span> Case Study
+              </p>
+              <h4 class="text-lg font-bold text-[var(--text-heading)] mb-3" x-text="mod.case_study.title"></h4>
+              <div class="space-y-3">
+                <template x-for="(para, cidx) in mod.case_study.body" :key="'case-'+cidx">
+                  <p class="text-sm text-[var(--text-body)] leading-relaxed" x-text="para"></p>
+                </template>
+              </div>
+              <p class="text-sm text-violet-200/80 mt-4 italic border-t border-violet-500/20 pt-4"><span class="font-semibold not-italic text-violet-300">Discussion: </span><span x-text="mod.case_study.discussion_prompt"></span></p>
+            </div>
+
+            <!-- Chapter summary -->
+            <div class="mt-8 rounded-xl border border-teal-500/30 bg-teal-500/[0.05] p-6">
+              <p class="text-teal-300 font-semibold text-xs uppercase tracking-wider mb-3">Chapter Summary: Key Takeaways</p>
+              <ul class="space-y-2">
+                <template x-for="(kt, ktidx) in mod.key_takeaways" :key="'kt-'+ktidx">
+                  <li class="flex gap-2 text-sm text-[var(--text-body)]">
+                    <span class="text-teal-400 shrink-0">✓</span>
+                    <span x-text="kt"></span>
+                  </li>
+                </template>
+              </ul>
+            </div>
+
+            <!-- References -->
+            <div class="mt-10 pt-6 border-t border-[var(--border)]">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-2">References</p>
+              <ol class="space-y-1.5">
+                <template x-for="(ref, i) in mod.references" :key="i">
+                  <li class="text-xs text-[var(--text-muted)] leading-relaxed" x-text="(i+1) + '. ' + ref"></li>
+                </template>
+              </ol>
+            </div>
+
+            <!-- Companion worksheet -->
+            <div class="mt-8 rounded-xl border border-amber-500/30 bg-amber-500/[0.05] p-6 flex items-start justify-between gap-4 flex-wrap">
+              <div>
+                <p class="text-amber-300 font-semibold text-xs uppercase tracking-wider mb-1 flex items-center gap-2">
+                  <span>📄</span> Companion Worksheet
+                </p>
+                <h4 class="text-base font-bold text-[var(--text-heading)] mb-1" x-text="mod.worksheet.title"></h4>
+                <p class="text-xs text-[var(--text-muted)] mb-2" x-text="mod.worksheet.publisher"></p>
+                <p class="text-sm text-[var(--text-body)]" x-text="mod.worksheet.description"></p>
+              </div>
+              <a :href="mod.worksheet.url" target="_blank" rel="noopener noreferrer"
+                 class="shrink-0 bg-amber-500/90 hover:bg-amber-500 text-slate-950 font-semibold text-sm px-4 py-2 rounded-lg transition whitespace-nowrap">
+                Open Worksheet ↗
+              </a>
+            </div>
+
+            <!-- LAB -->
+            <div class="mt-8 rounded-2xl border border-indigo-500/30 bg-indigo-500/[0.05] p-6">
+              <p class="text-indigo-300 font-semibold text-xs uppercase tracking-wider mb-1 flex items-center gap-2">
+                <span>🧪</span> Practice Lab
+              </p>
+              <h4 class="text-lg font-bold text-[var(--text-heading)] mb-1" x-text="mod.lab.title"></h4>
+              <p class="text-sm text-[var(--text-muted)] mb-5" x-text="mod.lab.instructions"></p>
+
+              <!-- Lab 1: matching -->
+              <template x-if="mod.lab.type==='matching'">
+                <div>
+                  <div class="grid md:grid-cols-2 gap-3">
+                    <div class="space-y-2">
+                      <template x-for="(pair, idx) in mod.lab.pairs" :key="'left-'+idx">
+                        <button @click="matchClickLeft(mod.lab.id, idx)"
+                          :disabled="isMatched(mod.lab.id, idx)"
+                          class="w-full text-left px-3 py-2.5 rounded-lg text-sm border transition"
+                          :class="isMatched(mod.lab.id, idx) ? 'bg-emerald-500/10 border-emerald-500/40 text-emerald-300' : (labState[mod.lab.id].selectedLeft===idx ? 'bg-indigo-500/20 border-indigo-500/50 text-[var(--text-heading)]' : 'bg-[var(--surface-solid)] border-[var(--border-strong)] text-[var(--text-body)] hover:border-[var(--border-strong)]')"
+                          x-text="pair.left"></button>
+                      </template>
+                    </div>
+                    <div class="space-y-2">
+                      <template x-for="ridx in labState[mod.lab.id].rightOrder" :key="'right-'+ridx">
+                        <button @click="matchClickRight(mod.lab.id, ridx)"
+                          :disabled="isMatched(mod.lab.id, ridx)"
+                          class="w-full text-left px-3 py-2.5 rounded-lg text-sm border transition"
+                          :class="isMatched(mod.lab.id, ridx) ? 'bg-emerald-500/10 border-emerald-500/40 text-emerald-300' : 'bg-[var(--surface-solid)] border-[var(--border-strong)] text-[var(--text-body)] hover:border-[var(--border-strong)]'"
+                          x-text="mod.lab.pairs[ridx].right"></button>
+                      </template>
+                    </div>
+                  </div>
+                  <p class="mt-4 text-xs" :class="labState[mod.lab.id].matched.length === mod.lab.pairs.length ? 'text-emerald-400' : 'text-[var(--text-muted)]'"
+                     x-text="labState[mod.lab.id].matched.length === mod.lab.pairs.length ? '✓ All matched — lab complete.' : labState[mod.lab.id].matched.length + ' / ' + mod.lab.pairs.length + ' matched'"></p>
+                </div>
+              </template>
+
+              <!-- Lab 2: radius checker -->
+              <template x-if="mod.lab.type==='radius-checker'">
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="space-y-3">
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Distance Between Venues (miles)</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].miles" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Days Between Shows</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].days" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Radius Clause (miles)</label>
+                        <input type="number" min="0" x-model.number="labState[mod.lab.id].radiusMiles" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Radius Window (days)</label>
+                        <input type="number" min="0" x-model.number="labState[mod.lab.id].radiusDays" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="rounded-xl border p-5 flex flex-col justify-center"
+                       :class="radiusConflict(mod.lab.id) ? 'border-rose-500/40 bg-rose-500/[0.08]' : 'border-emerald-500/40 bg-emerald-500/[0.08]'">
+                    <p class="text-xs uppercase tracking-wider font-semibold mb-2" :class="radiusConflict(mod.lab.id) ? 'text-rose-300' : 'text-emerald-300'"
+                       x-text="radiusConflict(mod.lab.id) ? 'Radius Conflict' : 'No Conflict'"></p>
+                    <p class="text-sm text-[var(--text-body)]" x-text="radiusConflict(mod.lab.id)
+                        ? 'This booking falls inside the protected radius/window — expect it to be blocked or to require the promoter\'s written waiver.'
+                        : 'This booking falls outside the protected radius/window and should be clear to book.'"></p>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 3: deal comparator -->
+              <template x-if="mod.lab.type==='deal-comparator'">
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="space-y-3">
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Gross Ticket Sales ($)</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].gross" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Approved Expenses ($)</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].expenses" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Flat Guarantee Offer ($)</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].guarantee" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Door Split (%)</label>
+                      <input type="number" min="0" max="100" x-model.number="labState[mod.lab.id].splitPct" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                  </div>
+                  <div class="space-y-3">
+                    <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-1">Flat Fee Payout</p>
+                      <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(labState[mod.lab.id].guarantee)"></p>
+                    </div>
+                    <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-1">Door Split Payout</p>
+                      <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(dealSplitPayout(mod.lab.id))"></p>
+                    </div>
+                    <div class="bg-emerald-500/[0.08] border border-emerald-500/40 rounded-xl p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-emerald-300 mb-1">Versus Deal Payout (Best of Both)</p>
+                      <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(dealVersusPayout(mod.lab.id))"></p>
+                    </div>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 4: checklist -->
+              <template x-if="mod.lab.type==='checklist'">
+                <div>
+                  <div class="w-full h-1.5 rounded-full bg-[var(--surface-2)] overflow-hidden mb-4">
+                    <div class="h-full bg-indigo-500 transition-all" :style="'width: ' + checklistProgress(mod.lab.id) + '%'"></div>
+                  </div>
+                  <div class="space-y-2">
+                    <template x-for="(item, idx) in mod.lab.items" :key="idx">
+                      <label class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-[var(--surface-solid)] border border-[var(--border)] cursor-pointer hover:border-[var(--border-strong)]">
+                        <input type="checkbox" x-model="labState[mod.lab.id].checked[idx]" class="w-4 h-4 rounded accent-indigo-500">
+                        <span class="text-sm text-[var(--text-body)]" :class="labState[mod.lab.id].checked[idx] ? 'line-through text-[var(--text-muted)]' : ''" x-text="item"></span>
+                      </label>
+                    </template>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 5: timeline tracker -->
+              <template x-if="mod.lab.type==='timeline-tracker'">
+                <div class="space-y-5">
+                  <template x-for="(stage, sIdx) in mod.lab.stages" :key="sIdx">
+                    <div>
+                      <p class="text-xs font-semibold uppercase tracking-wider text-indigo-300 mb-2" x-text="stage.label"></p>
+                      <div class="space-y-2">
+                        <template x-for="(item, iIdx) in stage.items" :key="iIdx">
+                          <label class="flex items-center gap-3 px-3 py-2 rounded-lg bg-[var(--surface-solid)] border border-[var(--border)] cursor-pointer hover:border-[var(--border-strong)]">
+                            <input type="checkbox" x-model="labState[mod.lab.id].checked[sIdx][iIdx]" class="w-4 h-4 rounded accent-indigo-500">
+                            <span class="text-sm text-[var(--text-body)]" :class="labState[mod.lab.id].checked[sIdx][iIdx] ? 'line-through text-[var(--text-muted)]' : ''" x-text="item"></span>
+                          </label>
+                        </template>
+                      </div>
+                    </div>
+                  </template>
+                </div>
+              </template>
+
+              <!-- Lab 6: travel estimator -->
+              <template x-if="mod.lab.type==='travel-estimator'">
+                <div>
+                  <div class="grid md:grid-cols-3 gap-4 mb-5">
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Crew Size</label>
+                      <input type="number" min="1" x-model.number="labState[mod.lab.id].crewSize" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Route Miles</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].routeMiles" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Travel Days</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].travelDays" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                  </div>
+                  <div class="grid md:grid-cols-3 gap-4">
+                    <template x-for="mode in travelEstimate(mod.lab.id)" :key="mode.label">
+                      <div class="rounded-xl border p-4" :class="mode.cheapest ? 'border-emerald-500/40 bg-emerald-500/[0.08]' : 'border-[var(--border)] bg-[var(--surface)]'">
+                        <p class="text-[11px] uppercase tracking-wider mb-1" :class="mode.cheapest ? 'text-emerald-300' : 'text-[var(--text-muted)]'" x-text="mode.label + (mode.cheapest ? ' · Cheapest' : '')"></p>
+                        <p class="text-lg font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(mode.cost)"></p>
+                        <p class="text-xs text-[var(--text-muted)] mt-1" x-text="mode.note"></p>
+                      </div>
+                    </template>
+                  </div>
+                  <p class="text-[11px] text-[var(--text-faint)] mt-3">Estimates for practice purposes only — real quotes vary by carrier, season, and market.</p>
+                </div>
+              </template>
+
+              <!-- Lab 7: crew call builder -->
+              <template x-if="mod.lab.type==='crew-call-builder'">
+                <div>
+                  <div class="space-y-2 mb-4">
+                    <template x-for="(row, idx) in labState[mod.lab.id].rows" :key="row.id">
+                      <div class="grid grid-cols-12 gap-2 items-center">
+                        <input type="text" x-model="row.role" placeholder="Role (e.g. FOH Engineer)" class="col-span-4 bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                        <input type="time" x-model="row.time" class="col-span-3 bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                        <input type="text" x-model="row.notes" placeholder="Notes" class="col-span-4 bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                        <button @click="removeCrewRow(mod.lab.id, row.id)" class="col-span-1 text-rose-400 hover:text-rose-300 text-sm">✕</button>
+                      </div>
+                    </template>
+                  </div>
+                  <button @click="addCrewRow(mod.lab.id)" class="text-sm text-indigo-300 hover:text-indigo-200 mb-6">+ Add crew row</button>
+
+                  <div class="bg-gradient-to-b from-[var(--surface-solid)] to-[var(--bg)] border border-[var(--border)] rounded-xl overflow-hidden">
+                    <div class="bg-indigo-500/10 border-b border-indigo-500/30 px-5 py-3">
+                      <p class="text-[11px] uppercase tracking-widest text-indigo-300 font-semibold">Crew Call Sheet</p>
+                    </div>
+                    <div class="divide-y divide-slate-800">
+                      <template x-for="row in labState[mod.lab.id].rows" :key="'preview-'+row.id">
+                        <div class="flex items-center justify-between px-5 py-3 text-sm">
+                          <span class="text-[var(--text-body)]" x-text="row.role || 'Untitled role'"></span>
+                          <span class="text-[var(--text-muted)]" x-text="row.notes"></span>
+                          <span class="font-semibold text-[var(--text-heading)] tabular-nums" x-text="row.time || '—'"></span>
+                        </div>
+                      </template>
+                    </div>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 8: per diem calculator -->
+              <template x-if="mod.lab.type==='perdiem-calculator'">
+                <div class="grid md:grid-cols-2 gap-6">
+                  <div class="space-y-3">
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Crew Size</label>
+                      <input type="number" min="1" x-model.number="labState[mod.lab.id].crewSize" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Tour Days</label>
+                      <input type="number" min="1" x-model.number="labState[mod.lab.id].tourDays" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Per Diem Rate ($/day) — GSA FY2026 default</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].rate" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Target Float ($)</label>
+                      <input type="number" min="0" x-model.number="labState[mod.lab.id].floatAmount" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                    </div>
+                  </div>
+                  <div class="space-y-3">
+                    <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-1">Total Per Diem Budget</p>
+                      <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(perDiemTotal(mod.lab.id))"></p>
+                    </div>
+                    <div class="bg-emerald-500/[0.08] border border-emerald-500/40 rounded-xl p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-emerald-300 mb-1">Total Cash Needed (Per Diem + Float)</p>
+                      <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(perDiemTotal(mod.lab.id) + (Number(labState[mod.lab.id].floatAmount) || 0))"></p>
+                    </div>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 9: day sheet -->
+              <template x-if="mod.lab.type==='daysheet'">
+                <div class="grid lg:grid-cols-2 gap-6">
+                  <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-3">
+                    <div class="grid grid-cols-2 gap-3">
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Date</label>
+                        <input type="date" x-model="daysheet.date" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">City</label>
+                        <input type="text" x-model="daysheet.city" placeholder="Austin, TX" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Venue Name</label>
+                      <input type="text" x-model="daysheet.venue" placeholder="The Mohawk" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Local Promoter Contact</label>
+                      <input type="text" x-model="daysheet.promoter" placeholder="Jamie Ruiz — (555) 010-2938" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Load-In</label>
+                        <input type="time" x-model="daysheet.loadin" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Soundcheck</label>
+                        <input type="time" x-model="daysheet.soundcheck" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Doors</label>
+                        <input type="time" x-model="daysheet.doors" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Set Time</label>
+                        <input type="time" x-model="daysheet.settime" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                      </div>
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Curfew</label>
+                      <input type="time" x-model="daysheet.curfew" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+                    </div>
+                  </div>
+
+                  <div class="bg-gradient-to-b from-[var(--surface-solid)] to-[var(--bg)] border border-[var(--border)] rounded-xl overflow-hidden shadow-xl h-fit">
+                    <div class="bg-emerald-500/10 border-b border-emerald-500/30 px-5 py-4">
+                      <p class="text-[11px] uppercase tracking-widest text-emerald-400 font-semibold">Day Sheet</p>
+                      <h3 class="text-xl font-bold text-[var(--text-heading)]" x-text="(daysheet.city || 'City') + ' — ' + (daysheet.venue || 'Venue Name')"></h3>
+                      <p class="text-[var(--text-muted)] text-sm mt-0.5" x-text="formatDate(daysheet.date)"></p>
+                    </div>
+                    <div class="px-5 py-4 border-b border-[var(--border)]">
+                      <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-1">Local Promoter Contact</p>
+                      <p class="text-sm text-[var(--text-body)]" x-text="daysheet.promoter || '—'"></p>
+                    </div>
+                    <div class="divide-y divide-slate-800">
+                      <template x-for="row in scheduleRows()" :key="row.label">
+                        <div class="flex items-center justify-between px-5 py-3">
+                          <span class="text-sm text-[var(--text-muted)]" x-text="row.label"></span>
+                          <span class="text-sm font-semibold text-[var(--text-heading)] tabular-nums" x-text="row.time || '—'"></span>
+                        </div>
+                      </template>
+                    </div>
+                    <div class="px-5 py-3 bg-fuchsia-500/[0.06] border-t border-fuchsia-500/20">
+                      <p class="text-[11px] text-fuchsia-300">⏱ Curfew is a hard stop — build in a buffer before it.</p>
+                    </div>
+                  </div>
+                </div>
+              </template>
+
+              <!-- Lab 10: settlement -->
+              <template x-if="mod.lab.type==='settlement'">
+                <div>
+                  <div class="grid lg:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-3">
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Gross Ticket Sales ($)</label>
+                        <input type="number" min="0" step="0.01" x-model.number="settlement.gross" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Venue-Approved Production/Security Expenses ($)</label>
+                        <input type="number" min="0" step="0.01" x-model.number="settlement.expenses" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Local Tax (%)</label>
+                        <input type="number" min="0" max="100" step="0.01" x-model.number="settlement.taxPct" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                      <div>
+                        <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Band's Percentage Split (%)</label>
+                        <input type="number" min="0" max="100" step="0.01" x-model.number="settlement.bandPct" class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50">
+                      </div>
+                    </div>
+                    <div class="space-y-3">
+                      <div class="bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5">
+                        <p class="text-[11px] uppercase tracking-wider text-[var(--text-muted)] mb-1">Net Revenue</p>
+                        <p class="text-2xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(netRevenue())"></p>
+                        <p class="text-xs text-[var(--text-muted)] mt-1">Gross − expenses − local tax</p>
+                      </div>
+                      <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-sky-500/[0.06] border border-sky-500/30 rounded-xl p-4">
+                          <p class="text-[11px] uppercase tracking-wider text-sky-300 mb-1">Venue's Cut</p>
+                          <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(venueCut())"></p>
+                        </div>
+                        <div class="bg-emerald-500/[0.06] border border-emerald-500/30 rounded-xl p-4">
+                          <p class="text-[11px] uppercase tracking-wider text-emerald-300 mb-1">Band Payout</p>
+                          <p class="text-xl font-bold text-[var(--text-heading)] tabular-nums" x-text="fmt(bandPayout())"></p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-medium text-[var(--text-muted)] mb-1">Tour Wrap Notes (practice only)</label>
+                    <textarea x-model="labState['lab-10'].wrapNotes" rows="3" placeholder="e.g. Settlement matched our count within $12. Merch cut confirmed at 80/20. Flag for next routing: radius clause with venue B expires in 45 days."
+                      class="w-full bg-[var(--bg)] border border-[var(--border-strong)] rounded-lg px-3 py-2 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-indigo-500/50"></textarea>
+                  </div>
+                </div>
+              </template>
+
+            </div>
+
+            <div class="flex items-center justify-between mt-8 pt-6 border-t border-[var(--border)]">
+              <button
+                x-show="mod.number > 1"
+                @click="activeModuleId = modules.find(m => m.number === mod.number - 1).id"
+                class="text-sm text-[var(--text-muted)] hover:text-[var(--text-body)]">← Previous Module</button>
+              <label class="flex items-center gap-2 text-sm text-[var(--text-muted)] cursor-pointer select-none">
+                <input type="checkbox" :checked="completed.includes(mod.id)" @change="toggleComplete(mod.id)" class="w-4 h-4 rounded accent-emerald-500">
+                Mark module complete
+              </label>
+              <button
+                x-show="mod.number < modules.length"
+                @click="activeModuleId = modules.find(m => m.number === mod.number + 1).id"
+                class="text-sm text-[var(--text-muted)] hover:text-[var(--text-body)]">Next Module →</button>
+            </div>
+          </div>
+        </template>
+      </div>
+    </template>
+
+    <!-- MENTOR CHAT -->
+    <template x-if="view==='chat'">
+      <div class="max-w-3xl mx-auto px-8 py-10 flex flex-col" style="height: 100vh;" x-cloak>
+        <div class="pt-2 pb-4">
+          <h2 class="text-2xl font-bold text-[var(--text-heading)]">Ask a Tour Manager</h2>
+          <p class="text-[var(--text-muted)] text-sm mt-1">Your veteran TM mentor — explains jargon immediately, and gets it when you relate this back to hospital-world stress.</p>
+        </div>
+
+        <div class="flex-1 overflow-y-auto bg-[var(--surface)] border border-[var(--border)] rounded-xl p-5 space-y-4" x-ref="chatScroll">
+          <template x-for="(m, i) in chatLog" :key="i">
+            <div class="flex" :class="m.role==='user' ? 'justify-end' : 'justify-start'">
+              <div class="max-w-[80%] rounded-2xl px-4 py-2.5 text-sm leading-relaxed"
+                   :class="m.role==='user' ? 'bg-indigo-500/20 border border-indigo-500/30 text-[var(--text-heading)]' : 'bg-amber-500/[0.08] border border-amber-500/25 text-[var(--text-body)]'">
+                <p x-text="m.text"></p>
+              </div>
+            </div>
+          </template>
+          <div x-show="chatLoading" class="text-xs text-[var(--text-muted)] italic">Mentor is typing…</div>
+        </div>
+
+        <form @submit.prevent="sendChat()" class="mt-4 flex gap-2">
+          <input type="text" x-model="chatInput" placeholder="e.g. What's a versus deal?"
+                 class="flex-1 bg-[var(--surface-solid)] border border-[var(--border-strong)] rounded-lg px-4 py-3 text-sm text-[var(--text-heading)] focus:outline-none focus:ring-2 focus:ring-amber-500/50">
+          <button type="submit" class="bg-amber-500/90 hover:bg-amber-500 text-slate-950 font-semibold text-sm px-5 rounded-lg transition">Send</button>
+        </form>
+      </div>
+    </template>
+
+  </main>
+
+  <!-- FLOATING CHAT BUTTON -->
+  <button
+    x-show="view !== 'chat'"
+    @click="view='chat'"
+    class="fixed bottom-6 right-6 bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold rounded-full w-14 h-14 shadow-xl shadow-amber-500/20 flex items-center justify-center text-xl transition"
+    title="Ask a Tour Manager"
+  >🎤</button>
+
+</div>
+
+<script id="kb-data" type="application/json">{{ knowledge_base | tojson }}</script>
+<script>
+function app() {
+  return {
+    modules: [],
+    view: 'module',
+    activeModuleId: null,
+    completed: [],
+    labState: {},
+    crewRowCounter: 0,
+
+    daysheet: {
+      date: '', city: '', venue: '', promoter: '',
+      loadin: '', soundcheck: '', doors: '', settime: '', curfew: ''
+    },
+
+    settlement: { gross: 5000, expenses: 800, taxPct: 8.25, bandPct: 80 },
+
+    chatLog: [
+      { role: 'mentor', text: "Hey — I've been out on the road as a Tour Manager for a long time, so ask me anything about advancing shows, riders, settlement, or day-of-show chaos. I'll always explain the jargon as I go." }
+    ],
+    chatInput: '',
+    chatLoading: false,
+
+    darkMode: true,
+
+    init() {
+      this.darkMode = document.documentElement.classList.contains('dark');
+
+      this.modules = JSON.parse(document.getElementById('kb-data').textContent).modules;
+      this.activeModuleId = this.modules[0].id;
+
+      const saved = localStorage.getItem('tmph_completed');
+      this.completed = saved ? JSON.parse(saved) : [];
+
+      this.modules.forEach(mod => {
+        const lab = mod.lab;
+        if (lab.type === 'matching') {
+          this.labState[lab.id] = {
+            selectedLeft: null,
+            matched: [],
+            rightOrder: lab.pairs.map((_, i) => i).sort(() => Math.random() - 0.5)
+          };
+        } else if (lab.type === 'radius-checker') {
+          this.labState[lab.id] = { miles: 45, days: 30, radiusMiles: 100, radiusDays: 60 };
+        } else if (lab.type === 'deal-comparator') {
+          this.labState[lab.id] = { gross: 6000, expenses: 900, guarantee: 2000, splitPct: 85 };
+        } else if (lab.type === 'checklist') {
+          this.labState[lab.id] = { checked: lab.items.map(() => false) };
+        } else if (lab.type === 'timeline-tracker') {
+          this.labState[lab.id] = { checked: lab.stages.map(s => s.items.map(() => false)) };
+        } else if (lab.type === 'travel-estimator') {
+          this.labState[lab.id] = { crewSize: 6, routeMiles: 1800, travelDays: 12 };
+        } else if (lab.type === 'crew-call-builder') {
+          this.labState[lab.id] = { rows: [
+            { id: ++this.crewRowCounter, role: 'FOH Engineer', time: '10:00', notes: 'Touring crew' },
+            { id: ++this.crewRowCounter, role: 'Local Stagehand x2', time: '08:00', notes: 'Load-in crew' }
+          ] };
+        } else if (lab.type === 'perdiem-calculator') {
+          this.labState[lab.id] = { crewSize: 6, tourDays: 21, rate: 68, floatAmount: 1500 };
+        } else if (lab.type === 'settlement') {
+          this.labState[lab.id] = { wrapNotes: '' };
+        } else {
+          this.labState[lab.id] = {};
+        }
+      });
+    },
+
+    toggleComplete(modId) {
+      if (this.completed.includes(modId)) {
+        this.completed = this.completed.filter(id => id !== modId);
+      } else {
+        this.completed = [...this.completed, modId];
+      }
+      localStorage.setItem('tmph_completed', JSON.stringify(this.completed));
+    },
+
+    toggleTheme() {
+      this.darkMode = !this.darkMode;
+      document.documentElement.classList.toggle('dark', this.darkMode);
+      localStorage.setItem('tmph_theme', this.darkMode ? 'dark' : 'light');
+    },
+
+    // ---- Matching lab ----
+    isMatched(labId, idx) {
+      return this.labState[labId].matched.includes(idx);
+    },
+    matchClickLeft(labId, idx) {
+      if (this.isMatched(labId, idx)) return;
+      this.labState[labId].selectedLeft = idx;
+    },
+    matchClickRight(labId, idx) {
+      const state = this.labState[labId];
+      if (this.isMatched(labId, idx) || state.selectedLeft === null) return;
+      if (state.selectedLeft === idx) {
+        state.matched.push(idx);
+      }
+      state.selectedLeft = null;
+    },
+
+    // ---- Radius checker lab ----
+    radiusConflict(labId) {
+      const s = this.labState[labId];
+      return (Number(s.miles) || 0) <= (Number(s.radiusMiles) || 0) && (Number(s.days) || 0) <= (Number(s.radiusDays) || 0);
+    },
+
+    // ---- Deal comparator lab ----
+    dealSplitPayout(labId) {
+      const s = this.labState[labId];
+      const net = Math.max((Number(s.gross) || 0) - (Number(s.expenses) || 0), 0);
+      return net * ((Number(s.splitPct) || 0) / 100);
+    },
+    dealVersusPayout(labId) {
+      const s = this.labState[labId];
+      return Math.max(Number(s.guarantee) || 0, this.dealSplitPayout(labId));
+    },
+
+    // ---- Checklist lab ----
+    checklistProgress(labId) {
+      const checked = this.labState[labId].checked;
+      if (!checked.length) return 0;
+      return Math.round((checked.filter(Boolean).length / checked.length) * 100);
+    },
+
+    // ---- Travel estimator lab ----
+    travelEstimate(labId) {
+      const s = this.labState[labId];
+      const crew = Number(s.crewSize) || 0;
+      const miles = Number(s.routeMiles) || 0;
+      const days = Number(s.travelDays) || 0;
+      const rooms = Math.ceil(crew / 2);
+
+      const bus = (days * 1200) + (miles * 0.65);
+      const van = (days * 220) + (miles * 0.58) + (days * rooms * 130);
+      const fly = (crew * 425) + (miles * 0.85) + (days * rooms * 130) + (days * 220);
+
+      const modes = [
+        { label: 'Tour Bus', cost: bus, note: 'Charter + fuel. Bunks cover lodging.' },
+        { label: 'Van + Trailer', cost: van, note: 'Rental + fuel + hotel rooms.' },
+        { label: 'Fly + Freight', cost: fly, note: 'Flights + freight + hotel + ground.' },
+      ];
+      const min = Math.min(...modes.map(m => m.cost));
+      modes.forEach(m => m.cheapest = m.cost === min);
+      return modes;
+    },
+
+    // ---- Crew call builder lab ----
+    addCrewRow(labId) {
+      this.labState[labId].rows.push({ id: ++this.crewRowCounter, role: '', time: '', notes: '' });
+    },
+    removeCrewRow(labId, rowId) {
+      this.labState[labId].rows = this.labState[labId].rows.filter(r => r.id !== rowId);
+    },
+
+    // ---- Per diem calculator lab ----
+    perDiemTotal(labId) {
+      const s = this.labState[labId];
+      return (Number(s.crewSize) || 0) * (Number(s.tourDays) || 0) * (Number(s.rate) || 0);
+    },
+
+    // ---- Day sheet ----
+    formatDate(d) {
+      if (!d) return 'Date TBD';
+      const dt = new Date(d + 'T00:00:00');
+      return dt.toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+    },
+    scheduleRows() {
+      return [
+        { label: 'Load-In', time: this.daysheet.loadin },
+        { label: 'Soundcheck', time: this.daysheet.soundcheck },
+        { label: 'Doors', time: this.daysheet.doors },
+        { label: 'Set Time', time: this.daysheet.settime },
+        { label: 'Curfew', time: this.daysheet.curfew },
+      ];
+    },
+
+    // ---- Settlement ----
+    netRevenue() {
+      const g = Number(this.settlement.gross) || 0;
+      const e = Number(this.settlement.expenses) || 0;
+      const t = g * ((Number(this.settlement.taxPct) || 0) / 100);
+      return Math.max(g - e - t, 0);
+    },
+    bandPayout() {
+      return this.netRevenue() * ((Number(this.settlement.bandPct) || 0) / 100);
+    },
+    venueCut() {
+      return this.netRevenue() - this.bandPayout();
+    },
+
+    fmt(n) {
+      return '$' + (n || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    },
+
+    async sendChat() {
+      const text = this.chatInput.trim();
+      if (!text) return;
+      this.chatLog.push({ role: 'user', text });
+      this.chatInput = '';
+      this.chatLoading = true;
+      this.$nextTick(() => this.scrollChat());
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: text })
+        });
+        const data = await res.json();
+        this.chatLog.push({ role: 'mentor', text: data.reply });
+      } catch (e) {
+        this.chatLog.push({ role: 'mentor', text: "Connection hiccup — try that again in a second." });
+      } finally {
+        this.chatLoading = false;
+        this.$nextTick(() => this.scrollChat());
+      }
+    },
+    scrollChat() {
+      const el = this.$refs.chatScroll;
+      if (el) el.scrollTop = el.scrollHeight;
+    }
+  }
+}
+</script>
+</body>
+</html>

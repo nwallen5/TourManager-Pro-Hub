@@ -1,0 +1,1063 @@
+{
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Foundations of Touring & the Tour Team",
+      "subtitle": "Who does what, and why the org chart matters before anything else",
+      "intro": [
+        "Touring is often described from the outside as chaos with a soundtrack — vans, deadlines, and improvisation. In practice, it is one of the more tightly structured operating models in live event production, precisely because there is no margin for ambiguity when a temporary organization has to assemble itself in a new building every 24 to 48 hours. This chapter builds the vocabulary and organizational map you will use for the rest of the course: who holds which authority, why the tour's route is itself a financial instrument rather than a travel itinerary, and what the touring industry's own research says about the physical and psychological cost of doing this work well.",
+        "None of this is exotic. Every discipline that runs recurring, high-stakes, time-boxed operations — hospitals included — develops the same basic scaffolding: defined roles, an escalation path, and a shared operating rhythm. What changes between a hospital unit and a tour bus is vocabulary and scale, not the underlying logic. This chapter is where that translation begins in earnest."
+      ],
+      "learning_objectives": [
+        "Distinguish the core touring roles — Tour Manager, Production Manager, Booking Agent, and Artist Manager — and explain how authority and reporting lines flow between them.",
+        "Explain why professional tours treat routing as a financial decision made before a single date is booked, not a scheduling convenience.",
+        "Summarize what current touring-industry research says about occupational mental health risk across the touring workforce, not just performers.",
+        "Articulate what 'duty of care' means in a touring context, and identify who is typically responsible for it."
+      ],
+      "video": {
+        "youtube_id": "t2XC-UhLVIw",
+        "title": "How I Accidentally Became A Tour Manager",
+        "description": "A working tour manager's first-person account of how the role actually works day to day — a useful reality check before this chapter's theory."
+      },
+      "worksheet": {
+        "title": "Tour Manager Cheat Sheet",
+        "publisher": "SoundGirls.org",
+        "description": "A practical, real-world reference sheet covering the core responsibilities and daily checklist of the tour manager role.",
+        "url": "https://soundgirls.org/tour-manager-cheat-sheet/"
+      },
+      "sections": [
+        {
+          "heading": "Who's Who on Tour: Roles and Reporting Lines",
+          "body": [
+            "A touring production is a temporary organization with a strict reporting structure: the Tour Manager (TM) oversees daily operations, budget, and personnel; the Production Manager (PM) owns the technical show (sound, lights, staging) and reports scope decisions to the TM; the Booking Agent negotiates and contracts the shows before the tour ever leaves home; and the Artist Manager sets overall career strategy and signs off on deals the agent brings in. Passman (2019) devotes his touring chapter specifically to clarifying these overlapping roles, noting that on smaller tours one person — often the TM — absorbs two or three of these functions at once.",
+            "The scale of the tour changes how sharply these lines are drawn, but not whether they exist. On an arena run, the TM, PM, and their respective assistants form a small executive layer with real specialization — the PM will rarely touch the budget, and the TM will rarely call sound cues. On a club-level or developing-artist tour, the same four functions still exist conceptually, but a single overworked person may be simultaneously advancing tomorrow's show, mixing tonight's, and negotiating next month's route with an agent by text message between sets. Berklee's Tour Personnel curriculum treats this scalability as a defining feature of the field: the roles are constant, but the org chart compresses or expands with the size of the production (Berklee, n.d.).",
+            "What doesn't compress, even on the smallest tour, is the reporting logic itself. Someone has final say on money. Someone has final say on the technical show. Someone had to say yes to the date in the first place. Naming those three functions explicitly — even if one person holds all three — is what prevents the kind of ambiguity that turns a minor problem (a broken monitor, a late load-in) into a full-blown crisis because nobody was clearly authorized to make the call."
+          ],
+          "jargon": [
+            { "term": "Tour Manager (TM)", "definition": "The person responsible for day-to-day operations, schedule, budget, and crew welfare while the tour is on the road." },
+            { "term": "Production Manager (PM)", "definition": "Owns the technical show — sound, lighting, staging, power — and manages the technical crew." },
+            { "term": "Booking Agent", "definition": "Negotiates and contracts performance dates with promoters/venues on the artist's behalf, before the tour departs." },
+            { "term": "Artist Manager", "definition": "Sets overall career strategy and has final sign-off on deals the booking agent brings to the table." }
+          ],
+          "protip": "On day one, get a single-page org chart with names, roles, and cell numbers for everyone on the tour — crew, promoter reps, and venue contacts. You will use it fifty times before week two.",
+          "hospitality_parallel": "This is identical to a hospital's chain of command — attending, charge nurse, unit coordinator, department head — each with defined authority and a clear escalation path. You already know how to work inside a structure like this; you're just relabeling the boxes.",
+          "citation": "Passman, 2019, Ch. 23; Berklee, n.d."
+        },
+        {
+          "heading": "The Business Model of a Tour: Why Routing Drives Everything",
+          "body": [
+            "Every subsequent decision on a tour — from crew size to per diems to which promoters will even take a meeting — flows downstream from the route. Atkins (2007) argues that routing is the single highest-leverage decision a tour makes, because a poorly routed tour burns its entire profit margin on fuel, hotels, and crew fatigue before a single ticket is sold. Professional tours are built as a geographic loop or line, not a list of cities chosen for their appeal alone.",
+            "It helps to think of the route as a first-draft budget rather than a map. Every jump between cities has a dollar figure attached to it — fuel, tolls, an extra hotel night, a lost off day that could have been a paid show — and those figures compound across a full run in ways that aren't obvious from looking at a list of dates in isolation. A promoter offering a great guarantee in a city that adds two unplanned travel days to the route may, on net, be a worse date than a smaller guarantee in a city that sits neatly on the existing line. This is exactly the kind of tradeoff Atkins pushes new tour managers to model explicitly rather than eyeball.",
+            "Routing also interacts directly with two topics covered later in this course: radius clauses, which restrict where else an artist can play near a given date (Module 2), and travel-mode economics, since the same 1,800-mile stretch of route costs dramatically different amounts by bus, van, or plane (Module 6). A tour manager who understands routing as a financial model, not a scheduling exercise, is already thinking several chapters ahead."
+          ],
+          "jargon": [
+            { "term": "Routing", "definition": "The sequence and geography of tour dates, planned to minimize travel distance and cost between cities." },
+            { "term": "Personal Appearance Contract", "definition": "Passman's term for the core legal agreement between artist and promoter/venue for a single performance." },
+            { "term": "Routing Sheet", "definition": "The master document listing every date, city, venue, and travel leg in sequence — the working draft of the tour's implicit budget." }
+          ],
+          "protip": "Before you agree to any date, ask to see the full routing sheet, not just your city. A single date can look great in isolation and still be a disaster in context.",
+          "hospitality_parallel": "You've already optimized sequences of constrained events across geography and time — OR block scheduling and discharge planning are routing problems with a different name.",
+          "citation": "Atkins, 2007"
+        },
+        {
+          "heading": "Tour Health: The Human Cost of the Road",
+          "body": [
+            "Touring's operational demands carry a documented mental-health cost that recent research has begun to quantify. A large-scale survey of more than 1,100 international touring professionals — musicians and crew alike — found elevated rates of depression, anxiety, burnout, and suicidality across the touring workforce, with touring crew outnumbering performers roughly five to one industry-wide and facing comparable stress exposure (International Musician, n.d.; ScienceDirect, 2021). Unlike most high-pressure occupations, touring personnel have historically lacked access to occupational health support or HR — a gap some major tours have begun closing by bringing licensed therapists on the road.",
+            "The industry's own literature has started to treat this as a structural problem rather than an individual one. Embleton's (2023) edited manual, produced with input from the Music Industry Therapist Collective, frames touring mental health as an occupational safety issue on par with any physical hazard covered later in this course — irregular sleep, isolation from normal support networks, financial precarity for developing acts, and a culture that has historically treated exhaustion as a badge of honor rather than a risk factor. The manual's core argument is that these are foreseeable, manageable risks, not an unavoidable cost of the job.",
+            "For a tour manager, this translates into a concrete responsibility that sits alongside budget and schedule: knowing the visible warning signs of burnout in your crew, building rest into the route where it's financially possible, and knowing what resources exist if someone needs more support than you can provide. None of this requires a clinical background — it requires treating crew wellbeing as a line item you actively manage, not a hope you carry."
+          ],
+          "jargon": [
+            { "term": "Tour Health Research Initiative", "definition": "Survey-based academic research tracking depression, anxiety, burnout, and suicidality risk across the international touring workforce." },
+            { "term": "Duty of Care", "definition": "An employer's or TM's obligation to reasonably protect the physical and psychological wellbeing of everyone on the tour, not just the artist." }
+          ],
+          "protip": "Build rest days and a standing check-in habit into the schedule the same way you'd budget for fuel — burnout is a routing problem as much as a wellness one.",
+          "hospitality_parallel": "You already understand duty of care from the clinical side — the difference on tour is that you're often the only person watching for it, since most crews have no HR or occupational health function at all.",
+          "citation": "International Musician, n.d.; ScienceDirect, 2021; Embleton, 2023"
+        }
+      ],
+      "case_study": {
+        "title": "The One-Person Tour",
+        "body": [
+          "Consider a developing artist three weeks into a 20-date club run. The 'crew' is four people: the artist, a bassist who also drives the van, a merch seller who also handles the crew's per diem cash, and a tour manager who is simultaneously advancing tomorrow's show, settling tonight's, and fielding a text from the booking agent about a possible radius conflict on a date being offered for next month. Ninety minutes before doors, the house sound engineer at tonight's venue says the promised backline amp isn't actually available.",
+          "There is no PM to call. There is no separate booking desk. The TM is the entire management layer for this tour, and every one of the roles described in this chapter — schedule, budget, technical show, and deal-making — currently lives in one person's head at once."
+        ],
+        "discussion_prompt": "If you were the TM in this scenario, which of the four role functions takes priority in the next ten minutes, and why? What would you have needed to do during the advance (Module 5) to have prevented this exact moment from happening at all?"
+      },
+      "key_takeaways": [
+        "Touring roles (TM, PM, Booking Agent, Artist Manager) are functionally consistent across tour size, but on smaller tours a single person routinely absorbs multiple functions.",
+        "Routing is a financial model, not a travel itinerary — every other cost on a tour is downstream of how the dates are sequenced geographically.",
+        "Independent, peer-reviewed research shows elevated rates of burnout, anxiety, and depression across the touring workforce, not only among performers.",
+        "Duty of care on tour is informal and TM-driven by default — a structural gap that professionals with an operations or clinical background are unusually well-suited to close."
+      ],
+      "references": [
+        "Atkins, M. (2007). *Tour:Smart: And Break the Band*. Chicago Review Press.",
+        "Berklee College of Music. (n.d.). *Tour Personnel* (BPMI-202) course description. college.berklee.edu/courses/bpmi-202",
+        "Embleton, T. (Ed.). (2023). *Touring and Mental Health: The Music Industry Manual*. Omnibus Press.",
+        "International Musician (Official Journal of the American Federation of Musicians). (n.d.). *Touring May Have Stopped, but Mental Health Issues Remain for Touring Musicians*. internationalmusician.org",
+        "Passman, D. S. (2019). *All You Need to Know About the Music Business* (10th ed.), Chapter 23: Touring. Simon & Schuster.",
+        "ScienceDirect. (2021). *Mental Health Issues Among International Touring Professionals in the Music Industry*. Journal of Affective Disorders. sciencedirect.com"
+      ],
+      "lab": {
+        "id": "lab-1",
+        "type": "matching",
+        "title": "Lab 1: Tour Team Matching",
+        "instructions": "Click a role, then click its correct responsibility. Match all six to complete the lab.",
+        "pairs": [
+          { "left": "Tour Manager", "right": "Owns daily schedule, budget, and crew welfare on the road" },
+          { "left": "Production Manager", "right": "Owns the technical show: sound, lighting, staging, power" },
+          { "left": "Booking Agent", "right": "Negotiates and contracts performance dates before departure" },
+          { "left": "Artist Manager", "right": "Sets career strategy and signs off on deals the agent brings" },
+          { "left": "FOH Engineer", "right": "Mixes the live sound from the audience-facing position" },
+          { "left": "Local Promoter", "right": "Represents the venue and markets the show in that city" }
+        ]
+      }
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Routing, Radius Clauses & Market Protection",
+      "subtitle": "The geography and contract law that shapes where you can play, and when",
+      "intro": [
+        "If Module 1 established that routing is a financial decision, this chapter examines the legal and physical constraints that shape what routes are even possible. Two forces do most of that shaping: geography itself, which sets the raw cost of moving people and gear between cities, and contract law, in the form of the radius clause — a provision that can quietly veto an otherwise perfect date. A third, less obvious constraint is accessibility law, which determines whether a venue on your route can legally and practically serve the entire ticket-buying public.",
+        "This chapter treats all three as inputs to the same decision: not just 'can we get from city A to city B,' but 'are we legally and operationally allowed to play both, and can we defend that route if challenged.'"
+      ],
+      "learning_objectives": [
+        "Explain why professional tours are routed as a geographic loop or line rather than a list of appealing cities.",
+        "Define a radius clause, identify its typical geographic and time parameters, and explain the legal reasoning behind it.",
+        "Describe the ADA's baseline accessibility and ticketing requirements as they apply to venue selection and routing.",
+        "Evaluate a hypothetical two-date booking for radius conflict and accessibility compliance."
+      ],
+      "video": {
+        "youtube_id": "V72ghYR4rsw",
+        "title": "Radius Clauses Explained: Music Industry Booking Secrets",
+        "description": "A booking-industry breakdown of how radius clauses are negotiated and why they exist, directly complementing this chapter's legal discussion."
+      },
+      "worksheet": {
+        "title": "Tour Route Sheet Template",
+        "publisher": "Google Sheets (industry template)",
+        "description": "A working routing-sheet template for logging every date, city, venue, and jump distance in sequence — the same document referenced throughout this chapter.",
+        "url": "https://docs.google.com/spreadsheets/d/1x7CxRS6waCwLJNWirVG5bNqkja5a-ELypCfHSP6wSr4/edit"
+      },
+      "sections": [
+        {
+          "heading": "Geographic Routing Logic",
+          "body": [
+            "Tours are built as a route, not a random list of cities. Booking agents and TMs map dates geographically to minimize 'jumps' (long drives or flights between shows) and control fuel, per diem, and crew fatigue costs. A well-routed tour moves in a loop or a line, rarely doubling back (Atkins, 2007).",
+            "Three routing patterns recur across the industry. A line route moves in one general direction across a continent and ends somewhere far from where it started — efficient, but it requires a return trip or a new outbound leg for the next tour. A loop route returns to (or near) its starting point, which is common for tours based out of a single home market and useful when gear or crew need to return to a home base between runs. A hub-and-spoke pattern, more common for shorter regional runs, radiates out from and back to a central city, trading some routing efficiency for the ability to keep a fixed base of operations. None of these patterns is inherently correct; the right one depends on the tour's budget, the crew's home base, and how the dates were offered in the first place.",
+            "Whichever pattern is used, the routing sheet becomes the single source of truth the rest of the tour is planned against — insurance, crew calls, and per diem budgeting (covered later in this course) all reference it directly."
+          ],
+          "jargon": [
+            { "term": "Jump", "definition": "The distance/time between one tour stop and the next. A 'long jump' means an overnight drive or a flight day with no show." },
+            { "term": "Off Day", "definition": "A non-performance day built into the route, usually for travel, rest, or a jump too long to do overnight." },
+            { "term": "Hub-and-Spoke Routing", "definition": "A routing pattern that radiates out from and back to a fixed home city, common on shorter regional runs." }
+          ],
+          "protip": "Ask for the routing sheet before you agree to anything. If the jumps look brutal on paper, they'll be worse in a van at 3am.",
+          "hospitality_parallel": "This is discharge planning and OR block scheduling with wheels — you already sequence constrained events across geography and time.",
+          "citation": "Atkins, 2007"
+        },
+        {
+          "heading": "Radius Clauses: Protecting the Promoter's Investment",
+          "body": [
+            "A radius clause is a contractual exclusivity right restricting the artist from performing within a defined distance and time window of a booked venue — commonly 100–120 miles and 60 days for ticketed events, though smaller clubs may use tighter terms like 30 miles / 30 days (Morgan Lewis, 2025; How To Concerts, n.d.). Legal scholarship has scrutinized these clauses more closely since the pandemic reshaped touring economics, noting they can disproportionately restrict developing artists (NYU JIPEL, n.d.). Radius clauses are negotiable, but breaching one — even unintentionally — can end a promoter relationship for years.",
+            "The underlying logic is straightforward risk allocation: a promoter fronts real money on marketing, venue rental, and staffing for a show, betting on a local audience that may only support one performance from that artist in a given window. If the same artist plays 40 miles away three weeks later, the promoter's investment is directly cannibalized. Radius clauses exist to make that bet safer, which is precisely why booking agents treat them as a normal, expected part of negotiation rather than a red flag — the red flag is a radius clause with no defined end date, or one so broad it effectively locks the artist out of an entire region for a year.",
+            "Because radius clauses are negotiable, an agent's job includes pushing back on unreasonable terms before signing, not just accepting them as boilerplate. A radius clause tied to a festival appearance, for instance, is a very different negotiation than one tied to a 200-capacity club — the club has far less leverage to demand the same terms a major festival can command."
+          ],
+          "jargon": [
+            { "term": "Radius Clause", "definition": "Contract term restricting other performances within a set distance/time of a show, protecting the promoter's ticket-sale market." },
+            { "term": "Radius Breach", "definition": "Playing a show inside a competitor's protected radius/window — can trigger financial penalties or blacklisting." }
+          ],
+          "protip": "Track every radius clause in a single master spreadsheet with venue, distance, and expiration date. One missed clause can torch a relationship with a promoter for years.",
+          "hospitality_parallel": "Functionally identical to a hospital system's exclusivity or non-compete clause with a referring physician group — you're protecting a market, not just a date.",
+          "citation": "Morgan Lewis, 2025; NYU JIPEL, n.d."
+        },
+        {
+          "heading": "Accessibility in Routing: ADA Compliance & Venue Selection",
+          "body": [
+            "Venue selection and routing decisions carry legal accessibility obligations under the Americans with Disabilities Act. Venues must provide wheelchair-accessible seating with unobstructed sightlines, dispersed throughout the room rather than clustered in one location, plus at least one accessible entrance with door openings of at least 32 inches (ADA.gov, n.d.). Ticketing adds a second layer: accessible seating must be sold at the same price, during the same on-sale windows, and through the same channels as any other ticket in that section — a rule that directly shapes how a TM and promoter structure presales and holds (ADA National Network, n.d.).",
+            "This matters at the routing stage, not just the day-of-show stage, because a route that looks efficient on a map can still create a compliance and reputational problem if a venue on it can't meet these baseline requirements. An older building with no elevator to a second-floor room, or a festival site with no accessible path from parking to stage, isn't just an inconvenience — it's a potential legal exposure for the promoter and, by extension, a reason to flag the date during advancing rather than discover the gap on show day.",
+            "Practically, this becomes one more question the TM adds to the routing conversation alongside radius clauses and jump distance: does this venue have a real, current accessibility plan, or does it have a verbal assurance that it's 'basically fine'? The two are not the same, and only one of them holds up if challenged."
+          ],
+          "jargon": [
+            { "term": "ADA Seating", "definition": "Wheelchair spaces, companion seats, and designated aisle seats offering a comparable viewing experience to general admission." },
+            { "term": "Accessible Entrance", "definition": "A venue entrance usable by patrons with mobility impairments, typically requiring ramps, automatic doors, or elevators and minimum door widths." }
+          ],
+          "protip": "Ask every venue for their accessibility plan during the advance, not as an afterthought — a venue that can't answer confidently is a venue that hasn't actually solved this.",
+          "hospitality_parallel": "This is patient-access and ADA compliance work you already know from a hospital facility — accessible entrances, equal-access scheduling, and documented accommodations aren't new concepts to you, just a new building.",
+          "citation": "ADA.gov, n.d.; ADA National Network, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The 45-Mile Problem",
+        "body": [
+          "A booking agent brings the TM an offer: a 900-capacity theater in a mid-size market, 45 miles from a venue the artist already played eight weeks ago under a contract with a 100-mile / 60-day radius clause. The new offer is financially excellent — the best guarantee of the run — and the promoter doesn't yet know about the earlier date.",
+          "The math is simple on its face: 45 miles is inside 100, and eight weeks (56 days) is just inside the 60-day window. On paper, this is a clean breach if booked as offered."
+        ],
+        "discussion_prompt": "Beyond simply declining the date, what are the TM's realistic options here — and what would you need from the original promoter to pursue any of them?"
+      },
+      "key_takeaways": [
+        "Tours are routed as loops, lines, or hub-and-spoke patterns based on budget, home base, and how dates were offered — not picked city by city on appeal alone.",
+        "Radius clauses exist to protect a promoter's financial investment in a local market and are a normal, negotiable part of booking, not a red flag by default.",
+        "Breaching a radius clause, even unintentionally, can permanently damage a promoter relationship — tracking every active clause is a non-negotiable administrative habit.",
+        "ADA accessibility requirements are a routing-stage question, not a day-of-show afterthought — a venue's ability to meet them should be confirmed before it's booked."
+      ],
+      "references": [
+        "ADA.gov (U.S. Department of Justice). (n.d.). *ADA Requirements: Ticket Sales*. ada.gov/resources/ticket-sales",
+        "ADA National Network. (n.d.). *Ticketing* (factsheet). adata.org/factsheet/ticketing",
+        "Atkins, M. (2007). *Tour:Smart: And Break the Band*. Chicago Review Press.",
+        "How To Concerts. (n.d.). *What is a Radius Clause?* howtoconcerts.com/what-is-a-radius-clause",
+        "Morgan Lewis. (2025). *Radius Clauses in Music Performance Contracts*. morganlewis.com/blogs/sourcingatmorganlewis/2025/05/radius-clauses-in-music-performance-contracts",
+        "NYU Journal of Intellectual Property & Entertainment Law. (n.d.). *The Heightened Harms of Radius Clauses in the Post-COVID Live Music Industry*. jipel.law.nyu.edu"
+      ],
+      "lab": {
+        "id": "lab-2",
+        "type": "radius-checker",
+        "title": "Lab 2: Radius Clause Conflict Checker",
+        "instructions": "Enter two venue dates, the distance between them in miles, and the radius clause terms. The lab tells you whether you have a conflict."
+      }
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Deal Structures & Performance Contracts",
+      "subtitle": "How artists actually get paid — and how to tell a good deal from a bad one",
+      "intro": [
+        "A booking is not one transaction; it's several stacked on top of each other. The base performance fee is the headline number, but riders, merchandise cuts, and songwriting royalties all move real money independently of that headline figure — and each one is negotiated, documented, and enforced differently. This chapter walks through the full financial anatomy of a single date: how the base deal is structured, what the attached rider actually commits both parties to, and how merchandise economics work as their own semi-independent deal layer.",
+        "The throughline across all three topics is the same: verbal understanding is not a deal. Every dollar figure discussed in this chapter is only real once it's written down, and a tour manager's job includes making sure nothing that matters is left to memory."
+      ],
+      "learning_objectives": [
+        "Compare Flat Fee, Door Split, and Versus Deal payment structures and calculate artist payout under each.",
+        "Explain the legal function of a performance rider and distinguish technical from hospitality riders.",
+        "Describe how merchandise cuts and hall fees work as an independent revenue-sharing arrangement.",
+        "Identify which deal terms should be locked in writing before a show, and why verbal agreements are insufficient in each case."
+      ],
+      "video": {
+        "youtube_id": "Uj2RcXB7XEY",
+        "title": "Most Common Deal Concert Promoters & Venues Use — Guarantee vs. Net Deal",
+        "description": "A promoter's-side explanation of how flat guarantees and net/percentage deals are actually structured and negotiated."
+      },
+      "worksheet": {
+        "title": "BAM! Complete Guide to Contract Riders",
+        "publisher": "Robert Baird / Baird Artists",
+        "description": "An in-depth professional guide walking through how performance contract riders are built, negotiated, and enforced.",
+        "url": "http://www.bairdartists.com/pdf/BAM-Guide-25-Complete-Guide-to-Contract-Riders.pdf"
+      },
+      "sections": [
+        {
+          "heading": "Flat Fee, Door Split & Versus Deals",
+          "body": [
+            "Passman (2019) identifies three dominant payment structures in personal appearance contracts. A Flat Fee guarantees the artist a fixed amount regardless of attendance — lowest risk, lowest upside. A Door Split (or 'percentage deal') pays the artist a share of net ticket revenue after approved expenses — higher risk, higher upside. A Versus Deal ('vs.') pays the GREATER of a guarantee or a percentage split, e.g., '$2,000 vs. 85% of net door' — the most common structure for developing and mid-tier touring acts because it puts a floor under the guarantee while preserving upside.",
+            "Each structure allocates risk differently between artist and promoter, and the right choice depends heavily on how confident either party is in ticket sales. A promoter offering a flat fee is effectively saying, 'I'm confident enough in this show that I'll absorb all the downside risk myself, in exchange for keeping all the upside if it sells out.' A promoter offering a straight door split is doing the opposite — pushing risk onto the artist in exchange for a lower guaranteed cost if the show underperforms. The versus deal is the market's compromise position, and its prevalence for developing acts reflects a simple reality: neither side has enough sales history to confidently price the show any other way.",
+            "Because the split percentage in a versus deal is calculated against 'net door' rather than gross ticket revenue, the definition of approved expenses deducted before that split matters enormously — a promoter who inflates production or security costs on paper is effectively lowering the artist's percentage payout without touching the headline split number."
+          ],
+          "jargon": [
+            { "term": "Guarantee", "definition": "The minimum flat payment owed to the artist regardless of ticket sales." },
+            { "term": "Versus Deal (vs.)", "definition": "Payment structure paying the greater of a flat guarantee or a percentage split." },
+            { "term": "Net Door", "definition": "Gross ticket revenue minus approved venue expenses (taxes, production costs, etc.)." }
+          ],
+          "protip": "Always request full settlement transparency in the contract rider — the right to see the actual box office statement, not just the promoter's verbal count.",
+          "hospitality_parallel": "A 'versus deal' is functionally identical to a managed-care contract paying the greater of a per-diem rate or a percentage of billed charges — you've read this exact clause type before, in a different font.",
+          "citation": "Passman, 2019, Ch. 23"
+        },
+        {
+          "heading": "Reading a Performance Contract Rider",
+          "body": [
+            "The performance contract itself is often short; the rider attached to it is where the real detail lives. Passman (2019) and Atkins (2007) both stress reading every line of a rider before signing, since it becomes a binding exhibit to the contract — a venue that can't deliver a rider item is contractually in breach, which is leverage the TM can use, but only if the gap was documented during advancing rather than discovered at load-in.",
+            "Riders are typically split into two distinct documents that get confused constantly, even by promoters who should know better: the technical rider, covered in depth in Module 4, specifies sound, lighting, power, and backline requirements. The hospitality rider covers backstage food, drink, and comfort items. Treating these as one document invites exactly the kind of gap that causes a fight at load-in — a promoter who read only the hospitality rider may have no idea the technical rider commits them to a specific number of local stagehands.",
+            "Every rider should also be read alongside a force majeure clause, which excuses performance obligations for events genuinely outside either party's control. The scope of that clause matters: a narrowly written force majeure clause (natural disaster, government order) protects both parties in genuine emergencies without becoming an escape hatch for a promoter who simply changes their mind about the show."
+          ],
+          "jargon": [
+            { "term": "Rider", "definition": "An attachment to the performance contract specifying requirements — split into technical and hospitality riders." },
+            { "term": "Force Majeure", "definition": "A standard contract clause excusing performance due to events outside either party's control (weather, disaster, etc.)." }
+          ],
+          "protip": "Highlight every 'must-have' rider line in one color and every 'nice-to-have' in another before you send it — it saves a fight with a promoter later over something that doesn't actually matter.",
+          "hospitality_parallel": "This is identical to reviewing a payer contract's covered-services exhibit line by line before your facility signs — you already know that the attachment matters more than the cover page.",
+          "citation": "Passman, 2019; Atkins, 2007"
+        },
+        {
+          "heading": "Merchandise Cuts & Hall Fees",
+          "body": [
+            "Merchandise has become a critical revenue line for touring artists as streaming royalties have shrunk, but most venues take a negotiated cut of on-site sales — commonly called a merch cut or hall fee. Industry reporting places standard cuts around 15–25%, though some venues have pushed toward 40% in recent years; the practice's origins are debated, with one account tracing it to 1970s–80s arena promoters wanting a share of the new 'souvenir' trade, and another to 1980s club owners compensating for lost bar sales at alcohol-light hardcore shows (Decibel Magazine, 2018; Outburn, n.d.).",
+            "Because the fee is a straight percentage off the top, it functions as its own deal term entirely separate from the performance fee negotiated under the flat/split/versus structures above — a promoter and artist can agree on an excellent performance guarantee and still end the night with a bad financial outcome for the artist if the merch cut wasn't negotiated with equal care. Merch companies increasingly write hard caps on hall fees directly into their own artist contracts to prevent exactly that, since the merch company's revenue is directly exposed to whatever cut the venue extracts (LiveAbout, n.d.).",
+            "This is also where hard merch (vinyl, posters, physical media) and soft merch (t-shirts, hoodies) sometimes diverge: some venue contracts apply a lower cut to hard merch or exempt it entirely, on the theory that it competes less directly with the venue's own concessions. A TM negotiating merch terms should treat the hall fee as seriously as the performance guarantee — for many developing artists, it is the larger of the two numbers by the end of a tour."
+          ],
+          "jargon": [
+            { "term": "Merch Cut / Hall Fee", "definition": "A percentage of on-site merchandise revenue retained by the venue, negotiated as part of the overall deal." },
+            { "term": "Hard Merch / Soft Merch", "definition": "Hard merch (vinyl, posters) versus soft merch (clothing) — some contracts apply different cut percentages to each category." }
+          ],
+          "protip": "Get the merch cut in writing before the tour, and ask your merch company whether their contract caps hall fees — that cap is leverage you don't have to negotiate yourself.",
+          "hospitality_parallel": "This is a facility or concession fee arrangement, the same category as a hospital gift shop or vendor licensing agreement — a cost of doing business on someone else's property.",
+          "citation": "Decibel Magazine, 2018; LiveAbout, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The Deal That Looked Better Than It Was",
+        "body": [
+          "An agent brings the TM two competing offers for the same date. Offer A: a flat $3,000 guarantee, 20% merch cut. Offer B: '$1,500 vs. 80% of net door,' 35% merch cut, with 'approved production expenses' left undefined in the draft contract.",
+          "On the performance fee alone, Offer B looks like it could out-earn Offer A if the show sells well. But the undefined production expenses and the much higher merch cut both cut directly against the artist's actual take-home number in ways that don't show up in a side-by-side comparison of just the headline deal structure."
+        ],
+        "discussion_prompt": "What specific language would you require the promoter add to Offer B's contract before recommending it, and what merch cut concession would make it competitive with Offer A?"
+      },
+      "key_takeaways": [
+        "Flat, door split, and versus deals allocate financial risk differently between artist and promoter — the right structure depends on sales confidence, not just which number looks biggest.",
+        "A rider is a binding contract exhibit, not a wish list — a venue that can't deliver a rider item is in breach, but only if the gap was caught and documented during advancing.",
+        "Technical and hospitality riders are separate documents covering separate obligations, and treating them as one document is a common, preventable source of show-day conflict.",
+        "Merchandise cuts function as an independent deal layer from the performance fee and, for many developing artists, represent the larger financial exposure by the end of a tour."
+      ],
+      "references": [
+        "Atkins, M. (2007). *Tour:Smart: And Break the Band*. Chicago Review Press.",
+        "Decibel Magazine. (2018). *Piece by Piece: Examining the Practice of Merch Cuts*. decibelmagazine.com",
+        "LiveAbout. (n.d.). *Here Is an Overview of How Tour Merchandising Works*. liveabout.com",
+        "Outburn. (n.d.). *The Merch Cuts Controversy*. outburn.com",
+        "Passman, D. S. (2019). *All You Need to Know About the Music Business* (10th ed.), Chapter 23: Touring. Simon & Schuster."
+      ],
+      "lab": {
+        "id": "lab-3",
+        "type": "deal-comparator",
+        "title": "Lab 3: Deal Structure Comparator",
+        "instructions": "Enter gross ticket sales, approved expenses, a flat guarantee offer, and a door-split percentage. Compare what the artist actually takes home under each deal structure."
+      }
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Technical Riders, Stage Plots & Insurance",
+      "subtitle": "The documents that get you in the building — and keep everyone covered",
+      "intro": [
+        "This chapter covers the paperwork that determines whether a tour is physically allowed to set up and perform in a given building at all: the technical specification of the show itself, and the insurance that protects everyone if something goes wrong while it's happening. Both categories share a common feature — they are effectively worthless if they exist only as a conversation. A technical rider that was 'basically covered on a call' and a COI that 'should be on file somewhere' both fail at the exact moment they're needed, which is usually load-in, under time pressure, in front of a local crew meeting the touring party for the first time.",
+        "We also cover rigging and fall-protection compliance in this chapter, since it sits at the intersection of the technical show and physical safety — the same overhead systems that fly a lighting rig are subject to structural engineering standards that exist because the failure mode, when it happens, is catastrophic."
+      ],
+      "learning_objectives": [
+        "Explain the function of a technical rider, stage plot, and input list, and how they work together during load-in.",
+        "State the standard general liability coverage thresholds venues require and explain the 'additional insured' endorsement.",
+        "Describe the OSHA/ANSI regulatory framework governing entertainment rigging and fall protection.",
+        "Build a pre-show compliance checklist covering riders, insurance, and rigging documentation."
+      ],
+      "video": {
+        "youtube_id": "RKQqrK8FHIk",
+        "title": "What is a RIDER? Part 1: Hospitality Riders",
+        "description": "A clear walkthrough of what riders actually contain and why technical and hospitality riders are treated as separate documents."
+      },
+      "worksheet": {
+        "title": "Stage Plot & Input List Builder",
+        "publisher": "Ridermaker.com",
+        "description": "A free tool for building a real stage plot and channel input list and exporting it as a PDF rider attachment — the exact document this chapter describes.",
+        "url": "https://ridermaker.com/stage-plot-tool"
+      },
+      "sections": [
+        {
+          "heading": "Technical Riders, Stage Plots & Input Lists",
+          "body": [
+            "A technical rider specifies sound, lighting, power, and backline requirements, and typically states the minimum number of local stagehands or specialized technicians the venue must supply, confirmed during advancing (IATSE, n.d.; Fox Theatre, 2022). A stage plot is a diagram of performer/gear placement; an input list pairs every microphone or direct input with a console channel, so a local crew that has never worked with the touring party before can still set up correctly (Daysheets, n.d.).",
+            "These three documents are meant to function as a single package precisely because a local crew is, by definition, working from cold information. The technical rider tells them what's needed in prose; the stage plot tells them where it physically goes; the input list tells the house sound engineer exactly what patches into which channel before the touring engineer even arrives. Sending only one of the three and assuming the venue will 'figure out the rest' is one of the most common, entirely preventable causes of a slow or chaotic load-in.",
+            "It's worth noting that the technical rider is a floor, not a wish list — a venue's inability to meet it is a genuine contractual problem, but only if the touring party can point to a rider clause that wasn't met. A verbally requested item that never made it into the written rider has essentially no enforceability, which is precisely why this course treats 'get it in writing' as a running theme rather than a one-time tip."
+          ],
+          "jargon": [
+            { "term": "Technical Rider", "definition": "Document specifying sound, lighting, power, and backline requirements for a performance." },
+            { "term": "Stage Plot", "definition": "A top-down diagram of instrument/performer placement onstage." },
+            { "term": "Input List", "definition": "A numbered list mapping each audio source to a mixing console channel." },
+            { "term": "Backline", "definition": "Instruments and amplification provided by the venue/local crew instead of touring with the artist." }
+          ],
+          "protip": "Send the stage plot and input list in the same email as the technical rider at the two-week mark — local crews often only skim one document, so redundancy saves you.",
+          "hospitality_parallel": "This is an OR setup diagram and equipment tray checklist — the exact same reason it exists: so a team that's never worked with you can set up correctly without you standing over their shoulder.",
+          "citation": "IATSE, n.d.; Fox Theatre, 2022; Daysheets, n.d."
+        },
+        {
+          "heading": "Certificates of Insurance & Additional Insured Status",
+          "body": [
+            "Most venues require general liability coverage of at least $1,000,000 per occurrence / $2,000,000 aggregate, and require the venue be listed as 'additional insured' on the certificate (ACT Insurance, n.d.). The additional insured endorsement extends the touring party's policy to cover the venue for claims arising from the touring party's activity on-site — meaning if a patron is injured near the stage and sues both the artist and the venue, the artist's policy defends both parties (Insurance Canopy, n.d.).",
+            "A missing or incorrectly worded COI is one of the most common reasons a load-in is delayed or denied at the door, and 'incorrectly worded' is doing real work in that sentence — a COI naming the wrong legal entity, missing the additional insured endorsement entirely, or falling short of the venue's stated coverage minimum is functionally the same as having no COI at all from the venue's perspective. Some venues additionally require 'primary and non-contributory' language, meaning the touring party's policy has to pay out first, before the venue's own policy is touched at all.",
+            "Because every venue on a route can have slightly different minimums and required wording, the only reliable system is a tracker checked against each venue's actual requirements, updated as COIs are requested and confirmed received — not a general assumption that 'our policy should cover it.'"
+          ],
+          "jargon": [
+            { "term": "COI", "definition": "Certificate of Insurance — proof of liability coverage, often required per-venue with specific wording." },
+            { "term": "Additional Insured", "definition": "The venue is added to the tour's insurance policy, extending coverage to them for incidents tied to the touring party's activity." },
+            { "term": "Primary & Non-Contributory", "definition": "A policy endorsement stating the touring party's insurance pays first, before the venue's own policy is touched." }
+          ],
+          "protip": "Build a COI tracker with venue name, required coverage minimum, and confirmation status. Send COIs proactively at the two-week advance mark — don't wait to be asked.",
+          "hospitality_parallel": "This is malpractice/liability credentialing for a stage instead of an OR — you've chased down insurance documentation before a procedure could happen; same muscle, different building.",
+          "citation": "ACT Insurance, n.d.; Insurance Canopy, n.d."
+        },
+        {
+          "heading": "Rigging Safety, Fall Protection & OSHA/ANSI Compliance",
+          "body": [
+            "Overhead rigging — flying speaker arrays, lighting trusses, and staging elements — is regulated by a combination of OSHA fall-protection and structural-safety rules and industry-specific ANSI standards maintained by the Entertainment Services and Technology Association, which set minimum design factors such as an 8:1 safety margin for overhead entertainment rigging systems (OSHA, n.d.). That 8:1 figure means a properly engineered system is rated to hold roughly eight times the actual working load it's carrying — a substantial built-in margin, but one that only holds if the system has been installed, inspected, and loaded correctly.",
+            "State regulators like Cal/OSHA publish venue-facing FAQs on live-event staging safety, and their core message is that temporary installations are not exempt from the same rigor applied to permanent ones — a truss flown for a single night carries the same physics and the same consequences of failure as one that's been up for a decade (Cal/OSHA, n.d.). Touring productions are expected to confirm a venue's rigging points, load limits, and current inspection status during the advance rather than assume the house crew has already verified it.",
+            "This is also where rigger credentials matter: arena- and theater-scale rigging is frequently performed by ETCP-certified riggers, a recognized certification specifically because the failure mode for improperly rigged overhead loads is catastrophic and immediate, not gradual. A TM doesn't need to be a rigger to do their job here — they need to know which questions to ask and refuse to accept 'it's always been fine' as documentation."
+          ],
+          "jargon": [
+            { "term": "Design Factor", "definition": "The engineered safety margin in a rigging system — commonly 8:1 for overhead entertainment rigging, meaning it can hold eight times its rated working load." },
+            { "term": "ETCP-Certified Rigger", "definition": "A rigger holding Entertainment Technician Certification Program credentials, often required by venues or insurers for arena/theater-scale rigging." }
+          ],
+          "protip": "Ask the venue for their most recent rigging inspection date and documented load limits during the two-week advance — 'it's always been fine' is not an inspection record.",
+          "hospitality_parallel": "This is equipment safety credentialing and preventive-maintenance verification — you already know that 'it worked last time' isn't the same as a documented, current inspection.",
+          "citation": "OSHA, n.d.; Cal/OSHA, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The COI That Wasn't Enough",
+        "body": [
+          "A venue's loading dock manager stops a load-in twenty minutes before the crew call, holding a printed COI. The policy limits are correct — $1M/$2M — and the venue is listed as an additional insured. But the endorsement doesn't include 'primary and non-contributory' language, which the venue's own contract rider explicitly requires, and the venue's legal team won't waive it on the spot.",
+          "The TM has a technically valid, professionally prepared COI in hand, and the load-in is still stopped."
+        ],
+        "discussion_prompt": "What should have happened during the two-week advance to prevent this exact standoff, and what are the TM's realistic options in the next twenty minutes?"
+      },
+      "key_takeaways": [
+        "A technical rider, stage plot, and input list function as one package — sending only part of it is a common, preventable cause of a slow load-in.",
+        "A rider item requested verbally but never written down is functionally unenforceable; only written rider terms create real contractual leverage.",
+        "General liability COIs must match each venue's specific coverage minimums and endorsement wording — a technically valid COI for one venue can still fail another venue's requirements.",
+        "Rigging safety is governed by both OSHA fall-protection rules and ANSI/ESTA design standards; a TM's job is knowing what documentation to demand, not performing the engineering itself."
+      ],
+      "references": [
+        "ACT Insurance. (n.d.). *What Are Venue Requirements for Event Insurance*. actinsurance.com/blog/venue-requirements-event-insurance",
+        "California Department of Industrial Relations (Cal/OSHA). (n.d.). *Safety on Staging for Live Events — Frequently Asked Questions*. dir.ca.gov/dosh/Event-Staging-Safety.html",
+        "Daysheets. (n.d.). *Stagehand — What Stagehands Do at Concerts*. daysheets.com/glossary/stagehand",
+        "Fox Theatre. (2022). *Stagehand General Conditions*. foxtheatre.org",
+        "IATSE (International Alliance of Theatrical Stage Employees). (n.d.). Official site. iatse.net",
+        "Insurance Canopy. (n.d.). *Event Insurance: Additional Insured & Certificates Explained*. insurancecanopy.com/blog/event-insurance-additional-insured-explained",
+        "Occupational Safety and Health Administration. (n.d.). *Fall Protection for the Entertainment Industry under the OSH Act of 1970*. osha.gov"
+      ],
+      "lab": {
+        "id": "lab-4",
+        "type": "checklist",
+        "title": "Lab 4: COI & Rider Compliance Checklist",
+        "instructions": "Work through the pre-show compliance checklist below. Your progress is tracked as you check items off.",
+        "items": [
+          "General liability COI received from every venue on the route",
+          "Venue listed as 'additional insured' on each COI, worded correctly",
+          "Primary & non-contributory endorsement confirmed where required",
+          "Technical rider sent to every venue at the 2-week mark",
+          "Stage plot and input list sent alongside the technical rider",
+          "Hospitality rider sent separately and confirmed received",
+          "Any rider gaps flagged and resolved before load-in, not at load-in",
+          "Backline / local-crew needs confirmed with each venue"
+        ]
+      }
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "The Art of the Advance",
+      "subtitle": "The pre-show communication timeline that prevents disasters",
+      "intro": [
+        "If the previous chapters covered what needs to be true about a show — the deal terms, the rider, the insurance — this chapter covers when and how that information actually gets confirmed. Advancing is the operational discipline that turns a signed contract into a show that runs on time, and it is, without much competition, the single highest-leverage habit a tour manager can build. Almost every disaster story in this industry traces back to something that was assumed instead of confirmed.",
+        "This chapter also addresses a wrinkle that catches new tour managers off guard: international dates don't run on the same advance clock as domestic ones. A visa timeline can dwarf the entire standard advance window, which means international planning has to start long before a route is even finalized."
+      ],
+      "learning_objectives": [
+        "Describe the standard 4-week / 2-week / 72-hour advance timeline and what gets confirmed at each stage.",
+        "Explain why touring is fundamentally a relationship business and how promoter reputation compounds over a career.",
+        "Identify the P-1B visa process and explain why international advance timelines must begin months earlier than domestic ones.",
+        "Build a staged advance checklist for a hypothetical show."
+      ],
+      "video": {
+        "youtube_id": "BkgSGK9JZCk",
+        "title": "Tour Manager Advancing | Concert and Event Production | How to Advance a Show",
+        "description": "A step-by-step walkthrough of the advancing process from a working production professional, covering exactly the 4-week/2-week/72-hour rhythm in this chapter."
+      },
+      "worksheet": {
+        "title": "How to Properly Advance a Show or Tour (Advance Template)",
+        "publisher": "Tour Manager Info",
+        "description": "A complete advance-email template with attachments checklist — technical rider, stage plot, input list, hospitality rider, and pass sheet.",
+        "url": "https://tourmanager.info/advancing-shows/"
+      },
+      "sections": [
+        {
+          "heading": "The 4-Week / 2-Week / 72-Hour Timeline",
+          "body": [
+            "Advancing is the process of confirming every logistical detail with the local promoter before the tour arrives. Industry advancing platforms structure this as a staged timeline: at four weeks out, confirm the basics — load-in time, parking, hotel, hospitality; at two weeks out, exchange the technical rider, stage plot, and input list, and confirm local crew/backline; at 72 hours out, do a final check-in on exact arrival time, day-of contact's cell number, and any last-minute changes (Eventric Support, n.d.). Berklee's Concerts and Touring curriculum frames this same staged-communication discipline as one of the core operational skills of professional tour and production management (Berklee, n.d.).",
+            "The staging matters as much as the content. Confirming rider details four weeks out is often premature — the promoter may not have finalized local crew yet — while confirming load-in time only 72 hours out is too late to fix a real conflict. Each stage is calibrated to what the receiving end can actually act on at that point in their own planning cycle, which is why skipping a stage (going straight from initial contact to a 72-hour check-in) tends to surface problems with no time left to solve them.",
+            "A completed advance should leave nothing about show day to inference. If a TM can't answer, off the top of their head, exactly what time the truck needs to be at the loading dock and who unlocks it, the advance isn't actually finished — it just feels finished because a few emails were exchanged."
+          ],
+          "jargon": [
+            { "term": "Advance", "definition": "The process (and the document) of confirming all show-day logistics with the venue/promoter ahead of arrival." },
+            { "term": "Advancer", "definition": "The person — often the TM — responsible for calling ahead and locking every detail before arrival." },
+            { "term": "Day Sheet", "definition": "The finalized, hour-by-hour schedule for a specific show day, distributed to the full touring party." }
+          ],
+          "protip": "Never advance a show over text only. Get one phone or video call in per venue — voices catch problems that email threads hide.",
+          "hospitality_parallel": "This is pre-op clearance and care coordination — calling ahead to confirm the room is ready, the equipment list matches, and the attending knows the start time. Just swap 'surgery' for 'set time.'",
+          "citation": "Eventric Support, n.d.; Berklee, n.d."
+        },
+        {
+          "heading": "Building Promoter Relationships That Last",
+          "body": [
+            "Atkins (2007) makes the case that touring is a relationship business before it is a logistics business — the same promoters and venues recur across a career, and a TM's reputation for being organized, honest, and easy to work with directly affects future routing options and deal terms. A single blown advance, missed COI, or radius breach follows an artist for years in a promoter network that talks to itself constantly.",
+            "This reputation effect compounds in both directions, which is easy to underestimate early in a career. A TM who consistently advances cleanly, shows up when promised, and resolves problems without drama becomes a promoter's preferred call for future dates — sometimes literally, in the form of better routing slots, earlier access to good support tours, or more flexibility when something inevitably goes wrong on a future date. The inverse is equally true and much harder to undo.",
+            "Because this reputation is built through dozens of small, unglamorous interactions rather than one dramatic moment, the practical habit worth building is simple: keep informal notes on every promoter after every show, and treat that record as a professional asset, not paperwork."
+          ],
+          "jargon": [
+            { "term": "Buyer", "definition": "Industry shorthand for the promoter or venue representative who is purchasing the performance." },
+            { "term": "Route Book", "definition": "A running record (formal or informal) of every venue, promoter, and deal a touring party has worked with." }
+          ],
+          "protip": "Keep informal notes on every promoter after the show — what went well, what didn't, who was easy to reach. It's the single best predictor of a smooth advance next time you're in that city.",
+          "hospitality_parallel": "This mirrors provider-relations work in healthcare — the same referring physicians and department heads recur, and your reputation for reliability compounds over a career, not a single case.",
+          "citation": "Atkins, 2007"
+        },
+        {
+          "heading": "Visas & International Advance Lead Times",
+          "body": [
+            "International dates compress the standard advance timeline into a much longer runway. A P-1B visa — the classification covering internationally recognized entertainment groups — requires the U.S. sponsor or agent to file Form I-129 along with a consultation letter from a recognized labor organization such as the American Federation of Musicians, evidence the group has performed together for at least a year, and proof of international recognition (USCIS, n.d.; AFM, n.d.).",
+            "Because that paperwork, plus AFM consultation review, routinely takes weeks to months before a tour ever reaches the standard four-week domestic advance window, immigration guidance is consistent on one point: start visa filings as early as possible in the booking process, not after the route is locked (U.S. Department of State, n.d.). In practice, this means a TM planning international dates has to run two advance clocks simultaneously — the familiar 4-week/2-week/72-hour rhythm for show-day logistics, and a separate, much longer clock for immigration paperwork that has to start the moment international dates become a realistic possibility, not once they're confirmed.",
+            "The consequence of getting this sequencing wrong isn't a delayed load-in — it's a cancelled tour. A visa denial or processing delay doesn't have a 72-hour fix the way a missing stage plot does, which is exactly why this timeline deserves to be treated as its own category of risk rather than folded into the general advance process."
+          ],
+          "jargon": [
+            { "term": "P-1B Visa", "definition": "The U.S. nonimmigrant visa classification for members of an internationally recognized entertainment group touring the United States." },
+            { "term": "Consultation Letter", "definition": "A required statement from a labor organization like the AFM confirming the nature of the work, submitted with a P-1B petition." }
+          ],
+          "protip": "Start visa paperwork the moment international dates are even likely, not confirmed — AFM consultation and USCIS processing can outrun your entire domestic advance schedule.",
+          "hospitality_parallel": "This is credentialing and licensure lead time for an out-of-state or international provider — you already know paperwork like this has to start months before the actual date, not weeks.",
+          "citation": "USCIS, n.d.; AFM, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The Advance That Went Silent",
+        "body": [
+          "A TM sends the standard 4-week advance email to a new promoter and gets a quick, friendly reply confirming load-in and parking. At the 2-week mark, the technical rider and stage plot go out — no response. Follow-up emails at ten days and five days also go unanswered. It's now 72 hours before the show, and the promoter has gone completely silent.",
+          "The contract is signed. The deposit, if any, has been paid. But nothing about the technical show, local crew, or exact arrival logistics has been confirmed in two weeks."
+        ],
+        "discussion_prompt": "At what point in this timeline should the TM have escalated beyond email, and what does escalation actually look like without damaging a promoter relationship the tour may need again next year?"
+      },
+      "key_takeaways": [
+        "The 4-week/2-week/72-hour advance structure is staged deliberately — each check-in is timed to what the promoter can actually confirm at that point in their own planning.",
+        "Touring is a relationship business first; a TM's reputation for reliability compounds across a career and directly shapes future routing and deal terms.",
+        "International dates require a separate, much longer visa-processing clock that must start as soon as international dates are plausible, not once they're confirmed.",
+        "A visa delay, unlike a logistics gap, generally has no 72-hour fix — which is why it deserves to be treated as its own risk category from the start of routing."
+      ],
+      "references": [
+        "American Federation of Musicians. (n.d.). *Need a Visa?* afm.org/what-we-are-doing/travel-resources/need-a-visa",
+        "Atkins, M. (2007). *Tour:Smart: And Break the Band*. Chicago Review Press.",
+        "Berklee College of Music. (n.d.). *Concerts and Touring* (MB-391) course description. college.berklee.edu/courses/mb-391",
+        "Eventric Support. (n.d.). *Advancing Events*. support.eventric.com/hc/en-us/articles/360060671272-Advancing-Events",
+        "U.S. Citizenship and Immigration Services. (n.d.). *P-1B: A Member of an Internationally Recognized Entertainment Group*. uscis.gov",
+        "U.S. Department of State. (n.d.). *9 FAM 402.14: Athletes, Artists, and Entertainers – P Visas*. fam.state.gov"
+      ],
+      "lab": {
+        "id": "lab-5",
+        "type": "timeline-tracker",
+        "title": "Lab 5: Advance Timeline Tracker",
+        "instructions": "Work an advance for a hypothetical show by checking off each milestone at the correct stage in the timeline.",
+        "stages": [
+          {
+            "label": "4 Weeks Out",
+            "items": ["Confirm load-in time", "Confirm parking / bus spot", "Confirm hotel block", "Send initial hospitality needs"]
+          },
+          {
+            "label": "2 Weeks Out",
+            "items": ["Send technical rider", "Send stage plot & input list", "Confirm local crew / backline", "Confirm COI received by venue"]
+          },
+          {
+            "label": "72 Hours Out",
+            "items": ["Confirm exact arrival time", "Get day-of contact's cell number", "Reconfirm doors/curfew", "Check weather / routing contingencies"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "module-6",
+      "number": 6,
+      "title": "International Logistics, Freight & Carnets",
+      "subtitle": "Moving people and gear across state and national lines without losing either",
+      "intro": [
+        "Module 5 established that international touring runs on a longer paperwork clock for people. This chapter covers the parallel — and equally strict — clock for equipment. Gear doesn't need a visa, but it does need its own customs documentation, and the consequences of getting it wrong are immediate and visible: a truck held at a border, a full backline seized pending duty payment, a show that can't happen because the instruments never arrived.",
+        "We also return here to the more basic domestic question of how a tour physically moves at all — bus, van, or plane — since that choice is itself a budget decision with consequences for everything from crew fatigue to how much control the touring party retains over their own gear."
+      ],
+      "learning_objectives": [
+        "Compare tour bus, van, and fly/freight travel modes and the operational tradeoffs of each.",
+        "Explain what an ATA Carnet is, what it covers, and why its manifest must be prepared well in advance.",
+        "Estimate travel costs across different transportation modes for a given route and crew size."
+      ],
+      "video": {
+        "youtube_id": "sYbUbKom23c",
+        "title": "The ATA Carnet: Explained… Save Time and Money at Customs!",
+        "description": "A direct explanation of how the ATA Carnet system works at the border, reinforcing this chapter's discussion of the manifest and customs process."
+      },
+      "worksheet": {
+        "title": "What is a Carnet? — Application & Manifest Guidance",
+        "publisher": "ATA Carnet (U.S. Council for International Business)",
+        "description": "The official step-by-step guidance for preparing a carnet manifest before international travel with touring equipment.",
+        "url": "https://www.atacarnet.com/what-carnet"
+      },
+      "sections": [
+        {
+          "heading": "Buses, Vans & Freight: Choosing the Right Mode",
+          "body": [
+            "Tour buses need overnight parking with shore power and clearance for a 45-foot coach, often arranged separately from the venue's own lot; vans are more flexible but still need secured overnight parking, especially with a gear trailer attached (Atkins, 2007). The choice between bus, van, and flying/freight is primarily a function of crew size, route length, and budget — Atkins frames it as one of the first financial decisions that shapes everything else about how a tour can be routed.",
+            "Each mode carries operational tradeoffs beyond the sticker price. A bus effectively doubles as a hotel, since sleeping bunks eliminate a nightly lodging cost that a van tour has to pay for separately — but a bus is also a large, expensive, fixed asset that constrains routing (parking, low bridges, tight city streets) in ways a van simply doesn't. Flying trades most of that flexibility problem for a different one: speed and range, at the cost of losing direct physical control over gear that now travels as freight, out of the touring party's hands for hours or days at a time.",
+            "Industry accounts of how touring parties actually move gear underscore that mode choice is rarely just a cost calculation — it also determines how much control the crew retains over handling and timing, and how much slack exists in the schedule if something goes wrong en route (New Wave Magazine, n.d.). A van tour that blows a tire can usually recover with a delay measured in hours; a fly date with mishandled freight can lose a show entirely."
+          ],
+          "jargon": [
+            { "term": "Shore Power", "definition": "An external electrical hookup allowing a parked tour bus to run AC/appliances without idling the engine." },
+            { "term": "Bus Spot", "definition": "The confirmed overnight parking location for the tour bus, ideally within walking distance of the venue." },
+            { "term": "Freight", "definition": "Gear shipped separately from the touring party, common on fly dates where trucking isn't practical." }
+          ],
+          "protip": "Always get bus/van parking confirmed in writing, with a specific address — 'parking is available downtown' is not a location.",
+          "hospitality_parallel": "This is ambulance bay and fleet logistics — reserving the right space for the right vehicle so the whole operation doesn't stall at the curb.",
+          "citation": "Atkins, 2007; New Wave Magazine, n.d."
+        },
+        {
+          "heading": "Crossing Borders: ATA Carnets & Customs",
+          "body": [
+            "An ATA Carnet is an internationally recognized customs document that lets a touring party bring instruments, audio gear, lighting, and stage props across 87+ countries' borders temporarily without paying import duty or tax, provided the same equipment leaves again (ATA Carnet / U.S. Council for International Business, n.d.; Business West, n.d.). The application starts with a manifest itemizing every piece of equipment traveling, from the largest cabinet to a single cable; consumables like batteries or gaffer tape are excluded because they won't leave the country.",
+            "Carnets dramatically speed up border crossings compared to ad hoc customs declarations, precisely because they front-load the paperwork: instead of a customs officer assessing duty on unfamiliar equipment at the border in real time, the carnet arrives pre-approved, with every item already itemized and its status already determined. The tradeoff is that the manifest has to be accurate and complete before departure — a border agent who finds equipment on the truck that isn't on the carnet manifest can treat the whole shipment as a compliance problem, not just the unlisted item.",
+            "Because the carnet has to match reality exactly, last-minute gear swaps are the most common way productions run into trouble at a border. Swapping a mixing console for a different model the week before departure, without updating the carnet manifest, is a small logistics decision that can turn into a large customs delay."
+          ],
+          "jargon": [
+            { "term": "ATA Carnet", "definition": "An international customs document permitting temporary duty-free import/export of professional equipment across participating countries." },
+            { "term": "Manifest", "definition": "The itemized equipment list attached to a carnet application — every piece of gear must be listed to be covered." }
+          ],
+          "protip": "Apply for a carnet weeks, not days, before departure — customs offices at the border will reject a manifest that doesn't match what's actually in the truck.",
+          "hospitality_parallel": "Think of a carnet as prior authorization for equipment instead of a procedure — a paperwork gate that, if skipped, stops everything cold at the point of service.",
+          "citation": "ATA Carnet, n.d.; Business West, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The Console That Wasn't on the Manifest",
+        "body": [
+          "A production manager swaps the touring digital mixing console for a smaller backup unit six days before an international run, after the original console develops an intermittent fault. The ATA Carnet manifest, filed three weeks earlier, still lists the original console by serial number.",
+          "At the border, a customs officer cross-checks the manifest against the truck's contents and finds a piece of equipment that doesn't match anything on the paperwork."
+        ],
+        "discussion_prompt": "What should the production team have done at the moment the console was swapped, and what are the realistic options now, with the truck already at the border?"
+      },
+      "key_takeaways": [
+        "Bus, van, and fly/freight each trade cost against flexibility, schedule resilience, and how much direct control the crew retains over gear.",
+        "An ATA Carnet allows duty-free temporary equipment import/export across 87+ countries, but only for gear that exactly matches the pre-filed manifest.",
+        "Carnet manifests must be treated as fixed once filed — any last-minute equipment change requires updating the manifest before departure, not after arrival at the border."
+      ],
+      "references": [
+        "ATA Carnet (U.S. Council for International Business). (n.d.). *ATA Carnets: The Easy, Economical, Essential Passport for Orchestral Touring*. atacarnet.com",
+        "Atkins, M. (2007). *Tour:Smart: And Break the Band*. Chicago Review Press.",
+        "Business West. (n.d.). *ATA Carnets for Music Equipment*. businesswest.co.uk/export/ata-carnet/sectors/music-concert",
+        "New Wave Magazine. (n.d.). *How Touring Musicians Actually Move Their Equipment*. newwavemagazine.com"
+      ],
+      "lab": {
+        "id": "lab-6",
+        "type": "travel-estimator",
+        "title": "Lab 6: Travel Mode Cost Estimator",
+        "instructions": "Enter crew size, total route miles, and number of travel days to compare estimated bus, van, and fly/freight costs for the leg."
+      }
+    },
+    {
+      "id": "module-7",
+      "number": 7,
+      "title": "Crew, Labor & Technical Production",
+      "subtitle": "Building the human side of a show, from the touring crew to the local hands",
+      "intro": [
+        "Every show is ultimately executed by people, and this chapter is about the labor systems, contracts, and physical risks that govern them. We cover four related topics: how union stagehand labor is structured under IATSE, how to actually build a functional crew call sheet, what union wage-scale contracts look like for touring musicians under the American Federation of Musicians, and the occupational hearing-health risks that come with a career spent near loud amplified sound.",
+        "The connecting thread is that touring crews — like any workforce doing physically and psychologically demanding work on a recurring basis — are protected by a real, if inconsistently applied, body of labor and safety standards. Knowing that framework exists is the first step to actually using it."
+      ],
+      "learning_objectives": [
+        "Explain how IATSE governs local stagehand labor, call times, and overtime at unionized venues.",
+        "Build a functional crew call sheet that sequences local and touring crew arrivals against the load-in schedule.",
+        "Describe AFM wage-scale touring contracts and use them as a pay benchmark on non-union tours.",
+        "Explain the OSHA/NIOSH noise exposure framework and what a hearing-conservation program includes."
+      ],
+      "video": {
+        "youtube_id": "ZXKQYXUBJU8",
+        "title": "In The Wings: A Documentary About the Backstage Crew",
+        "description": "A documentary look at the technical theatre crew whose labor and safety standards this chapter covers — the human side of IATSE and stagehand work."
+      },
+      "worksheet": {
+        "title": "Call Sheet Template",
+        "publisher": "Celtx",
+        "description": "A free, professional call sheet template adaptable for building a touring crew call — the same document structure covered in this chapter's lab.",
+        "url": "https://www.celtx.com/resources/callsheet-template/"
+      },
+      "sections": [
+        {
+          "heading": "Union Crews, Local Labor & IATSE",
+          "body": [
+            "In larger venues, local stagehands are frequently IATSE (International Alliance of Theatrical Stage Employees) members, meaning specific rules govern call times, overtime, and scope of work (IATSE, n.d.). Venue-specific stagehand general conditions documents — publicly posted by many theaters — spell out minimum crew calls, meal-break requirements, and overtime multipliers that a TM must budget for and cannot negotiate away (Fox Theatre, 2022).",
+            "These conditions exist as a floor, not a negotiating position, which is a distinction new tour managers sometimes miss. A venue's stagehand general conditions document isn't the opening offer in a conversation — it's the minimum legal terms under which local labor will be provided at all, and a TM who shows up expecting to negotiate a shorter meal break or a lower overtime rate is going to have an unproductive conversation with a house crew that has no authority to grant that anyway.",
+            "Rigging roles in particular often require ETCP (Entertainment Technician Certification Program) certification, connecting this section directly back to the rigging safety standards covered in Module 4 — the same physical risk that justifies an 8:1 design factor on overhead systems also justifies requiring a credentialed specialist to actually operate them."
+          ],
+          "jargon": [
+            { "term": "IATSE", "definition": "International Alliance of Theatrical Stage Employees — the primary stagehand labor union in North American live entertainment." },
+            { "term": "Crew Call", "definition": "The scheduled arrival time for local stagehands/crew, and the document listing who's needed when." },
+            { "term": "ETCP", "definition": "Entertainment Technician Certification Program — a recognized certification for riggers and other specialized technicians." }
+          ],
+          "protip": "Ask for the venue's stagehand general conditions document during the two-week advance, not the week of — meal-break and overtime rules directly affect your show-day budget and schedule.",
+          "hospitality_parallel": "This is functionally union staffing and shift-differential rules in a hospital — defined labor agreements that shape your schedule whether or not you personally negotiated them.",
+          "citation": "IATSE, n.d.; Fox Theatre, 2022"
+        },
+        {
+          "heading": "Building the Crew Call",
+          "body": [
+            "A crew call sheet lists every local and touring crew member needed for the day, their role, and their arrival time, so nobody shows up to a job that isn't ready for them yet (Daysheets, n.d.). Berklee's Tour Personnel coursework treats this as a core operational competency: matching the right number of hands to the right task at the right hour, coordinated against the load-in and soundcheck schedule (Berklee, n.d.).",
+            "A well-built crew call is staggered, not simultaneous. Bringing the full local crew in at the same moment the truck backs up to the dock guarantees that most of them stand around for the first thirty minutes with nothing to do — and under a union agreement with a minimum call length and overtime rules, that idle time is being paid for regardless. Sequencing arrivals so that riggers and loaders show up first, audio and lighting techs an hour or two later once the physical stage exists, and front-of-house staff closer to doors, keeps labor costs proportional to actual need.",
+            "The crew call sheet also functions as the single reference document that resolves the most common show-day question — 'who's supposed to be doing this right now' — without anyone having to track down the TM or PM to ask."
+          ],
+          "jargon": [
+            { "term": "Local Crew / Day Crew", "definition": "Stagehands hired locally for a single show day, as opposed to touring crew who travel with the artist." },
+            { "term": "Load-In Call", "definition": "The scheduled start time for the crew responsible for unloading and setting up the show." }
+          ],
+          "protip": "Stagger crew calls instead of bringing everyone in at once — a full crew with nothing to do yet just means more people standing around during load-in.",
+          "hospitality_parallel": "This is a staffing grid — the same discipline of matching headcount to task and hour that you already apply to a unit schedule.",
+          "citation": "Daysheets, n.d.; Berklee, n.d."
+        },
+        {
+          "heading": "AFM Touring Contracts & Wage Scales for Union Musicians",
+          "body": [
+            "When touring musicians work under an American Federation of Musicians (AFM) agreement — most common on Broadway-style touring productions and larger commercial tours — pay and working conditions are governed by negotiated wage scales rather than informal arrangements. The AFM's Pamphlet B agreement, covering short-engagement touring theatrical musicals, sets minimum weekly per diems (reaching roughly $875–$882/week in its most recent negotiated terms), paid sick leave after about six weeks of work, and escalating vacation accrual (AFM, n.d.; Local 802 AFM, n.d.).",
+            "A Short Engagement Tour (SET) — one that stays a week or less per city for most of its run — has historically carried lower pay and working-condition minimums than a full sit-down production, reflecting the added logistical burden of moving weekly rather than settling into one venue for an extended run. Recent contract negotiations have specifically targeted that gap, adding sick leave and bereavement provisions that didn't previously exist for SET musicians.",
+            "These figures give a TM a real, publicly available benchmark for what a well-negotiated touring pay package looks like, even on a non-union tour where terms are set entirely independently. That benchmark is useful in both directions: it protects a TM from underpaying crew relative to what the broader industry considers fair, and it gives a TM a concrete number to point to when justifying a budget to an artist or manager who's pushing for lower costs."
+          ],
+          "jargon": [
+            { "term": "Wage Scale", "definition": "The minimum negotiated pay rate for a specific type of touring engagement under a union agreement." },
+            { "term": "Short Engagement Tour (SET)", "definition": "A touring production that stays one week or less per city for most of its run, historically carrying lower pay and working-condition minimums than full sit-down productions." }
+          ],
+          "protip": "Even on a non-union tour, use published AFM scales as a sanity check on your own per diem and pay numbers — if you're materially below the union benchmark, be ready to explain why to your crew.",
+          "hospitality_parallel": "This is identical to referencing a union pay scale or collective bargaining minimum when setting compensation for traveling clinical staff — a public benchmark you check against even when you're not bound by it.",
+          "citation": "AFM, n.d.; Local 802 AFM, n.d."
+        },
+        {
+          "heading": "Hearing Conservation: OSHA/NIOSH Noise Exposure Standards",
+          "body": [
+            "Touring crews are routinely exposed to sound levels that exceed federal occupational limits — studies of rock-band production crews recorded time-weighted averages of 91–99.7 dBA under OSHA's standard and 94–102.8 dBA under NIOSH's more conservative one, both well above the 85 dBA threshold at which NIOSH recommends a formal hearing-conservation program (NIOSH, 1998; OSHA, n.d.).",
+            "NIOSH's recommended program includes exposure assessment, engineering and administrative controls, properly fitted hearing protection, and periodic audiometric testing — a structured, ongoing process, not a one-time reminder to wear earplugs. What makes this risk particularly easy to ignore is that hearing damage from chronic noise exposure is cumulative and largely painless in the moment; unlike an acute injury, there's no single incident that forces a response, which is exactly why an intentional program matters more than individual good intentions.",
+            "The population most at risk isn't necessarily the performers, who are often at some physical distance from the loudest elements of the sound system — it's FOH engineers, monitor engineers, and stagehands who work within a few feet of speaker stacks for years of cumulative exposure across a career, often without any formal hearing-conservation structure in place at all."
+          ],
+          "jargon": [
+            { "term": "dBA", "definition": "A-weighted decibels — the standard unit for measuring sound exposure relative to human hearing sensitivity, used in both OSHA and NIOSH exposure limits." },
+            { "term": "Time-Weighted Average (TWA)", "definition": "A worker's average noise exposure calculated across a full shift, used to determine whether hearing-conservation thresholds have been crossed." }
+          ],
+          "protip": "Keep a box of quality earplugs at FOH and in the crew van as a standing supply item, not a personal expense — cumulative hearing damage doesn't announce itself until it's permanent.",
+          "hospitality_parallel": "This is an occupational exposure program, structurally identical to a hospital's noise or radiation-exposure monitoring for staff — assessment, protective equipment, and periodic testing, just for a different hazard.",
+          "citation": "NIOSH, 1998; OSHA, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The Budget Line Nobody Wanted to Cut",
+        "body": [
+          "A TM is finalizing a tight tour budget and needs to find roughly $2,000 in savings across the run. Two line items are on the table: reducing the crew per diem below the AFM benchmark discussed in this chapter, or cutting the hearing-protection and in-ear-monitor budget the FOH and monitor engineers requested.",
+          "Both cuts are financially available. Neither is popular, and the artist manager is pushing for a decision by end of day."
+        ],
+        "discussion_prompt": "Using the frameworks from this chapter — union pay benchmarks and occupational hearing-conservation standards — which cut is more defensible, and how would you explain that reasoning to an artist manager focused purely on the budget line?"
+      },
+      "key_takeaways": [
+        "IATSE stagehand general conditions are a floor, not a negotiating position — meal breaks, call minimums, and overtime rules apply regardless of budget pressure.",
+        "A staggered crew call, sequenced against the actual load-in schedule, reduces idle paid labor time and gives everyone a single source of truth for who's needed when.",
+        "AFM wage scales provide a real, public benchmark for touring pay even on non-union tours, useful both for setting fair pay and for justifying budget decisions.",
+        "Touring crews face documented, cumulative noise exposure risk well above federal thresholds; a real hearing-conservation program requires ongoing assessment and protection, not just good intentions."
+      ],
+      "references": [
+        "American Federation of Musicians. (n.d.). *Pamphlet B and Short Engagement Touring Theatrical Musicals*. afm.org",
+        "American Federation of Musicians, Local 802. (n.d.). *Going on Tour? New Contract is Here*. local802afm.org",
+        "Berklee College of Music. (n.d.). *Tour Personnel* (BPMI-202) course description. college.berklee.edu/courses/bpmi-202",
+        "Daysheets. (n.d.). *Stagehand — What Stagehands Do at Concerts*. daysheets.com/glossary/stagehand",
+        "Fox Theatre. (2022). *Stagehand General Conditions*. foxtheatre.org",
+        "IATSE (International Alliance of Theatrical Stage Employees). (n.d.). Official site. iatse.net",
+        "National Institute for Occupational Safety and Health (NIOSH). (1998). *Criteria for a Recommended Standard: Occupational Noise Exposure*. U.S. Department of Health and Human Services. cdc.gov",
+        "Occupational Safety and Health Administration. (n.d.). *Occupational Noise Exposure*. osha.gov/noise"
+      ],
+      "lab": {
+        "id": "lab-7",
+        "type": "crew-call-builder",
+        "title": "Lab 7: Crew Call Sheet Builder",
+        "instructions": "Add crew roles, call times, and notes to build a distributable crew call sheet for a show day."
+      }
+    },
+    {
+      "id": "module-8",
+      "number": 8,
+      "title": "Tour Financials: Budgets, Floats & Per Diems",
+      "subtitle": "Where the money is planned before it's ever counted",
+      "intro": [
+        "Every topic in this course eventually shows up as a number in a budget: insurance premiums, merch cuts, union wage scales, hotel nights avoided by sleeping on a bus. This chapter is about the discipline of building that budget before the tour starts, and about the specific, recurring cash-flow mechanisms — the float and the per diem — that keep a tour solvent day to day on the road.",
+        "We also directly compare two legitimate but very different per diem benchmarks: the federal GSA reimbursement rate and the AFM's negotiated union rate, since understanding why they differ is more useful than simply picking one."
+      ],
+      "learning_objectives": [
+        "Explain the tour float and how it differs from budgeted, itemized expenses.",
+        "State the current GSA federal per diem benchmark and how it's structured.",
+        "Compare AFM union per diem rates to the GSA federal benchmark and explain the purpose behind each.",
+        "Calculate a total tour cash budget given crew size, tour length, and a chosen per diem rate."
+      ],
+      "video": {
+        "youtube_id": "lNtaEngj35I",
+        "title": "How Much DOES It Cost to Tour with a Big Band?",
+        "description": "A real-world cost breakdown of touring expenses, illustrating why the budgeting discipline in this chapter matters before a single date is booked."
+      },
+      "worksheet": {
+        "title": "Music Tour Budget Template",
+        "publisher": "Eventric (makers of Master Tour)",
+        "description": "A free, editable tour budget spreadsheet covering income, expenses, per diems, and budget-vs-actual tracking.",
+        "url": "https://www.eventric.com/news/music-tour-budget/"
+      },
+      "sections": [
+        {
+          "heading": "Building the Tour Budget & Float",
+          "body": [
+            "Passman (2019) frames tour budgeting as a break-even exercise done before the first date is booked: fixed costs (crew salaries, bus/van, insurance) against variable per-show income, with a cash float carried by the TM to cover day-to-day expenses — parking, tolls, emergency repairs, cash-only vendors. Tours that route without first modeling the budget frequently discover the profit margin only after it's already gone.",
+            "The float is deliberately distinct from the itemized line items in the budget — it exists precisely because touring generates a steady stream of small, unpredictable cash needs that don't fit neatly into a pre-planned category. A flat tire, a cash-only parking garage, a last-minute cable replacement: none of these are individually large, but a tour without accessible float cash has to solve each one through an improvised, often more expensive workaround, like a personal card that takes weeks to get reimbursed.",
+            "Because float spending is, by definition, less structured than the rest of the budget, it's also the part of tour finance most prone to becoming unaccountable if the TM doesn't build a discipline around it from day one — which is precisely why receipt tracking, covered in the pro-tip below, matters more for float spending than for any pre-negotiated, invoiced expense."
+          ],
+          "jargon": [
+            { "term": "Float", "definition": "Working cash the TM carries to cover incidental tour expenses on the road." },
+            { "term": "Break-Even", "definition": "The point at which total tour revenue equals total tour costs — the minimum bar every date collectively has to clear." }
+          ],
+          "protip": "Photograph every receipt the moment you get it. Glove-compartment receipts fade and vanish faster than you'd believe.",
+          "hospitality_parallel": "This is petty cash and departmental budget-to-actual tracking — you've almost certainly already built a system for something functionally identical.",
+          "citation": "Passman, 2019, Ch. 23"
+        },
+        {
+          "heading": "Per Diems: What's Fair and What's Standard",
+          "body": [
+            "There's no single legal mandate for touring per diems, but the U.S. General Services Administration's federal travel per diem rates are widely used across industries as a reasonable-rate benchmark. For fiscal year 2026, the GSA's standard CONUS meals & incidental expenses (M&IE) rate is $68/day, with higher tiers up to $92/day in higher-cost 'non-standard areas,' and travel days paid at 75% of the standard M&IE rate (GSA, 2026).",
+            "Many touring budgets anchor crew per diems to a similar band, adjusted for the specific cities on the route — a per diem that's generous in a lower-cost market can be genuinely insufficient in a major metro, which is why treating the GSA figure as a single flat number across an entire route understates the real cost of feeding a crew in expensive cities.",
+            "It's worth being explicit with crew about which benchmark a given tour's per diem is drawing from, since — as the next section makes clear — the federal rate and a negotiated union rate serve different purposes and land at meaningfully different numbers."
+          ],
+          "jargon": [
+            { "term": "Per Diem", "definition": "A fixed daily allowance paid to touring personnel for food/incidentals." },
+            { "term": "M&IE", "definition": "Meals & Incidental Expenses — the GSA's standard federal benchmark category for daily food/incidental reimbursement." },
+            { "term": "Non-Standard Area (NSA)", "definition": "A GSA-designated high-cost city or region where per diem rates run above the standard CONUS rate." }
+          ],
+          "protip": "Budget per diems by city tier, not a flat number across the whole route — a $68/day rate doesn't stretch the same in a major market as it does elsewhere.",
+          "hospitality_parallel": "Identical in structure to per-diem and travel-reimbursement policy for traveling clinical staff — you're applying a federal benchmark rate to a very different job title.",
+          "citation": "GSA, 2026"
+        },
+        {
+          "heading": "Union Per Diems vs. Federal Benchmarks",
+          "body": [
+            "Comparing union and federal per diem standards gives a TM a useful negotiating range. The AFM's Pamphlet B touring agreement sets musician per diems around $875–$882 per week — roughly $125/day — well above the GSA's FY2026 standard federal M&IE benchmark of $68/day used elsewhere in this course (Local 802 AFM, n.d.; GSA, 2026).",
+            "The gap reflects genuinely different purposes rather than one number simply being 'more correct.' The GSA rate is a reimbursement ceiling designed for federal employees on discrete, typically short business trips, with predictable access to normal food infrastructure. The AFM rate is a negotiated labor minimum reflecting the specific, sustained demands of touring life — weeks or months on the road, unpredictable access to affordable food near a venue, and the general cost premium of living out of hotels and green rooms indefinitely.",
+            "A TM budgeting for a non-union tour can reasonably plan somewhere between the two, depending on route cost-of-living and what the tour can actually afford — but that decision should be made deliberately, with the reasoning stated plainly to crew, rather than defaulting to the lower number simply because it's the one more commonly cited outside the touring industry."
+          ],
+          "jargon": [
+            { "term": "Negotiated Minimum", "definition": "A pay or benefit floor set through collective bargaining, as opposed to a reimbursement benchmark like the GSA rate." }
+          ],
+          "protip": "If your per diem sits closer to the federal floor than the union benchmark, say so plainly when you set expectations with crew — clarity beats a number that quietly disappoints people three weeks into a tour.",
+          "hospitality_parallel": "This is the same comparison you'd make between a federal reimbursement rate and a union-negotiated differential for traveling staff — two legitimate benchmarks serving different purposes.",
+          "citation": "Local 802 AFM, n.d.; GSA, 2026"
+        }
+      ],
+      "case_study": {
+        "title": "Building the Budget Backward",
+        "body": [
+          "An artist manager gives a TM a hard ceiling: total tour costs, including per diems and float, cannot exceed $38,000 for a 21-day, 6-person run. Running the numbers at the AFM-benchmark per diem (~$125/day per person) alone consumes nearly $16,000 of that ceiling before a single hotel night, insurance premium, or float dollar is budgeted.",
+          "The manager is not willing to raise the ceiling and is asking the TM to 'just make the numbers work.'"
+        ],
+        "discussion_prompt": "Using the GSA and AFM benchmarks from this chapter, what per diem rate would you propose, and how would you justify that number to both the artist manager and the crew who will be living on it?"
+      },
+      "key_takeaways": [
+        "A tour budget is a break-even model built before booking, not a running tally kept after the fact — fixed costs against variable per-show income, plus a float for unpredictable cash needs.",
+        "The GSA's FY2026 federal M&IE benchmark is $68/day standard, up to $92/day in high-cost areas, with travel days paid at 75% of the standard rate.",
+        "AFM union per diems run roughly $125/day, reflecting the sustained cost of touring life rather than short discrete business travel.",
+        "Per diem decisions should be made deliberately against a stated benchmark, not defaulted to the lowest available number, and communicated clearly to crew."
+      ],
+      "references": [
+        "American Federation of Musicians, Local 802. (n.d.). *Going on Tour? New Contract is Here*. local802afm.org",
+        "Passman, D. S. (2019). *All You Need to Know About the Music Business* (10th ed.), Chapter 23: Touring. Simon & Schuster.",
+        "U.S. General Services Administration. (2026). *FY 2026 Per Diem Rates*. gsa.gov/travel/plan-book/per-diem-rates"
+      ],
+      "lab": {
+        "id": "lab-8",
+        "type": "perdiem-calculator",
+        "title": "Lab 8: Per Diem & Float Budget Calculator",
+        "instructions": "Enter crew size, number of tour days, a per diem rate (GSA FY2026 default provided), and a target float amount to calculate the total cash budget needed."
+      }
+    },
+    {
+      "id": "module-9",
+      "number": 9,
+      "title": "Day of Show (DOS) Reality",
+      "subtitle": "Hour-by-hour live-event choreography",
+      "intro": [
+        "Everything covered so far in this course — contracts, riders, insurance, crew, budget — converges on a single day that has to run in a fixed, largely unforgiving sequence. This chapter is the closest thing this course has to a live simulation: the actual hour-by-hour choreography of a show day, from bus spotting to load-out, plus the safety and emergency-planning obligations that run underneath the whole schedule.",
+        "The core idea to hold onto is that a show day isn't a series of independent tasks — it's a single dependency chain. A delay at load-in doesn't stay contained to load-in; it propagates forward through soundcheck, doors, set time, and curfew unless someone actively manages the schedule to absorb it."
+      ],
+      "learning_objectives": [
+        "Sequence a show day from bus spotting/load-in through soundcheck and doors, and explain why each step depends on the one before it.",
+        "Define set time and curfew and explain the legal/contractual weight curfew carries.",
+        "Describe the baseline safety obligations — structural, crowd, and weather — that apply to any live show, not only large festivals.",
+        "Build a complete day sheet for a hypothetical show."
+      ],
+      "video": {
+        "youtube_id": "gKyOzjaMzp4",
+        "title": "What Happens Before Show Day // Touring Sound Engineer Pre-Production",
+        "description": "A touring engineer's account of the hours leading into a show day, tracking closely with this chapter's hour-by-hour breakdown."
+      },
+      "worksheet": {
+        "title": "Day Sheet Template",
+        "publisher": "High Road Inc",
+        "description": "A free, professional day sheet template used industry-wide for distributing the hour-by-hour show-day schedule to the touring party.",
+        "url": "https://info.highroadusa.com/tourdaysheet"
+      },
+      "sections": [
+        {
+          "heading": "Hour-by-Hour: Load-In to Doors",
+          "body": [
+            "Modern tour management platforms structure show day as a fixed sequence: bus spotting and load-in, soundcheck, then doors — the publicly advertised time the venue opens to ticket holders (Eventric, n.d.; Daysheets, n.d.). Doors time is treated as sacred: it's printed on tickets and marketing, and all technical work must be fully wrapped and cleared from public sightlines before it happens.",
+            "Every stage in this sequence exists because the one before it has to finish first, which is why a schedule that looks generously padded on paper can still collapse under a single upstream delay. A load-in that starts forty-five minutes late doesn't just lose forty-five minutes — it compresses whatever buffer soundcheck had, which then compresses the buffer between soundcheck and doors, and so on down the chain. Passman (2019) notes that the day sheet distributed to the touring party exists specifically to prevent the ambiguity that causes doors to slip, but a day sheet only helps if someone is actively watching the actual clock against the planned one and making real-time adjustments.",
+            "That active management — deciding what gets trimmed, what gets a hard no, and what absolutely cannot move — is arguably the single most visible, real-time skill a tour manager exercises on any given day, more than any document produced in advance of it."
+          ],
+          "jargon": [
+            { "term": "Load-In", "definition": "The process of moving all gear from vehicles into the venue and onto the stage." },
+            { "term": "Soundcheck", "definition": "The pre-show technical rehearsal where sound levels and monitor mixes are set and tested." },
+            { "term": "Doors", "definition": "The publicly advertised time the venue opens to ticket holders." }
+          ],
+          "protip": "Walk the load-in path yourself before gear starts moving. A single locked door or missing loading-dock key can cost an hour you don't have.",
+          "hospitality_parallel": "Doors is a scheduled surgery start time or clinic open time — publicly committed, tightly protected, and a domain where you already have zero tolerance for slippage.",
+          "citation": "Eventric, n.d.; Daysheets, n.d.; Passman, 2019"
+        },
+        {
+          "heading": "Set Time, Curfew & Load-Out",
+          "body": [
+            "'Set time' is the artist's scheduled on-stage window; 'curfew' is the hard legal or contractual cutoff for amplified sound, often tied to city noise ordinances or venue licensing, with financial penalties for violation (Passman, 2019). Immediately after the final note, load-out begins — gear is broken down and reloaded in reverse order of load-in, while the TM simultaneously heads into settlement.",
+            "Curfew deserves particular respect because it's one of the few show-day elements with real legal teeth attached to it, distinct from the merely contractual obligations covered elsewhere in this course. A city noise ordinance doesn't care whether the delay was the touring party's fault, the venue's fault, or an act of nature — the amplified sound has to stop at the stated time, full stop, and the financial and licensing consequences of missing it can fall on the venue, the promoter, or the artist depending on how the contract allocates that risk.",
+            "Load-out, by contrast, is a purely operational challenge rather than a legal one, but it's frequently underestimated because it happens at the lowest-energy, highest-fatigue point of the day. A load-out plan built with the same care as the load-in plan — assigned roles, a clear sequence — is what keeps a late night from becoming an even later one."
+          ],
+          "jargon": [
+            { "term": "Set Time", "definition": "The scheduled start (and often end) time for the artist's performance." },
+            { "term": "Curfew", "definition": "The mandatory hard-stop time for amplified sound, often driven by city ordinance or venue license." },
+            { "term": "Load-Out", "definition": "The process of breaking down and reloading all gear after the show ends." }
+          ],
+          "protip": "Always know the curfew before the band walks onstage, and build in a 10-minute buffer for a clean, non-panicked ending.",
+          "hospitality_parallel": "This is a hard OR block end-time or mandated shift-change cutoff — a legally enforced boundary you plan the whole timeline backward from.",
+          "citation": "Passman, 2019"
+        },
+        {
+          "heading": "Show Day Safety: Security, Weather & Emergency Planning",
+          "body": [
+            "Beyond the schedule itself, day-of-show operations carry a legal and ethical safety obligation spanning structural staging risk, crowd management, and weather contingencies. Cal/OSHA's live-event staging guidance stresses that temporary structures, rigging, and power distribution must be treated with the same rigor as permanent installations, since temporary doesn't mean lower-risk (Cal/OSHA, n.d.).",
+            "Broader event-safety frameworks add crowd-density planning, credentialed security staffing, and a documented weather-hold/evacuation plan as baseline requirements for any show expecting a real audience — not optional extras reserved for large festivals only (Space City Pro, 2024). A 200-capacity club show and a 20,000-capacity outdoor festival face different absolute risks, but both require the same basic category of planning: who has authority to stop the show, under what conditions, and what happens to the crowd if they do.",
+            "This is the piece of day-of-show planning most likely to get skipped under time pressure, precisely because it usually doesn't matter — most shows never need an emergency plan invoked. That's exactly why it has to be settled during the advance rather than improvised in the moment: the one show where it does matter is not a good time to be figuring out for the first time who's actually in charge of the decision."
+          ],
+          "jargon": [
+            { "term": "Weather Hold", "definition": "A pause in the show or load-in triggered by unsafe weather conditions (lightning, high wind), governed by a pre-agreed threshold and decision-maker." },
+            { "term": "Credentialed Security", "definition": "Security personnel with documented training/certification appropriate to crowd size and venue type, as opposed to informal or unlicensed staffing." }
+          ],
+          "protip": "Confirm who has the actual authority to call a weather hold before doors — during the advance, not during the storm.",
+          "hospitality_parallel": "This is an emergency preparedness and incident command plan — you already know 'we'll figure it out if it happens' is not a plan, on a unit or on a stage.",
+          "citation": "Cal/OSHA, n.d.; Space City Pro, 2024"
+        }
+      ],
+      "case_study": {
+        "title": "The Forty-Five-Minute Hole",
+        "body": [
+          "Load-in starts forty-five minutes late because of a routing delay on the last jump. The day sheet had built in a fifteen-minute buffer before soundcheck, which is now gone, along with a thirty-minute deficit still needing to be absorbed somewhere before doors — a hard, publicly advertised, non-negotiable time.",
+          "Soundcheck, load-in completion, and dinner break are all still outstanding on the schedule, and doors is now less than three hours away."
+        ],
+        "discussion_prompt": "As the TM, what gets compressed, what gets cut entirely, and what absolutely cannot move — and how do you communicate those decisions to a crew that's already stressed from the late start?"
+      },
+      "key_takeaways": [
+        "A show day is a single dependency chain, not a list of independent tasks — a delay at any early stage propagates forward unless actively managed.",
+        "Curfew carries real legal weight distinct from ordinary contractual obligations, and its consequences don't care whose fault the delay was.",
+        "Load-out is underestimated because it happens at the lowest-energy point of the day; it deserves the same planning rigor as load-in.",
+        "Weather-hold and emergency-decision authority must be settled during the advance — the night it's actually needed is the wrong time to figure it out."
+      ],
+      "references": [
+        "California Department of Industrial Relations (Cal/OSHA). (n.d.). *Safety on Staging for Live Events — Frequently Asked Questions*. dir.ca.gov/dosh/Event-Staging-Safety.html",
+        "Daysheets. (n.d.). *Stagehand — What Stagehands Do at Concerts*. daysheets.com/glossary/stagehand",
+        "Eventric. (n.d.). *Master Tour: The Professional Tour Management Software*. eventric.com",
+        "Passman, D. S. (2019). *All You Need to Know About the Music Business* (10th ed.), Chapter 23: Touring. Simon & Schuster.",
+        "Space City Pro. (2024). *Event Safety Standards: A Comprehensive Guide to Legal Compliance and Ethics*. spacecitypro.com"
+      ],
+      "lab": {
+        "id": "lab-9",
+        "type": "daysheet",
+        "title": "Lab 9: Day Sheet Generator",
+        "instructions": "Fill in the show details to render a clean, distributable day sheet — just like Master Tour or Daysheets."
+      }
+    },
+    {
+      "id": "module-10",
+      "number": 10,
+      "title": "Settlement, Accounting & the Tour Wrap",
+      "subtitle": "Where the money is tracked, split, reconciled, and closed out",
+      "intro": [
+        "This final chapter closes the loop the course opened in Module 3: every deal term negotiated before the tour becomes a real number only through the settlement and accounting process that happens after the show. We cover how a nightly box office settlement actually runs, how those nightly numbers roll up into a tour-wide wrap report, and a revenue stream that's easy to lose entirely if nobody is deliberately tracking it — songwriter performance royalties tied to the setlist.",
+        "The theme that closes this course is the same one that opened it: none of this money is real until it's documented, reconciled, and reported. A great deal negotiated in Module 3 and a clean show run in Module 9 both still depend on someone doing careful, unglamorous accounting work at the end of the night."
+      ],
+      "learning_objectives": [
+        "Explain the box office settlement process and Pollstar's standard definition of gross ticket revenue.",
+        "Describe what a tour wrap report contains and why weekly reconciliation matters more than a single end-of-tour push.",
+        "Explain how performance rights organizations distribute songwriter royalties based on reported setlists.",
+        "Run a complete settlement calculation from gross sales to final artist payout."
+      ],
+      "video": {
+        "youtube_id": "4wr7GWbuuLc",
+        "title": "How Concert Promoters Make Money — Ancillary Revenue",
+        "description": "A breakdown of promoter economics beyond the ticket price, useful context for understanding what's actually being negotiated at settlement."
+      },
+      "worksheet": {
+        "title": "How to Be a Tour Manager — Module 4: Steps of Settlement",
+        "publisher": "The Tour Collective",
+        "description": "A detailed professional walkthrough of the settlement process, including gross box office receipts, deductions, and payout calculation.",
+        "url": "https://static1.squarespace.com/static/5b0f35ce36099b76f732b8d0/t/5efbb886787ae6356f59ca8f/1593555087913/HTBATM-Module+4.pdf"
+      },
+      "sections": [
+        {
+          "heading": "Running a Box Office Settlement",
+          "body": [
+            "After doors close, the TM (or tour accountant) meets with the venue's box office/promoter rep to reconcile ticket sales, approved deductions, and the final artist payout per the deal terms. Pollstar's box office reporting standard defines gross specifically as total monies received from ticket sales, excluding taxes, outlet, or venue fees — a distinction that matters because it's the same definition promoters and venues use when they report the same show (Pollstar, n.d.).",
+            "Passman (2019) recommends the TM independently verify the count rather than rely solely on the promoter's number, and this course has treated that instinct as a running principle since Module 3: every number in this business is only as good as the documentation behind it. A settlement meeting is not an adversarial event by default, but it should always be treated as a verification event — the TM's job is to arrive with an independently calculated expected payout and compare it against the promoter's figures, not to simply accept whatever total is presented.",
+            "Comps — complimentary tickets for guest list, press, or industry — are deducted from gross before any payout calculation, which means an unusually large comp list can meaningfully shrink an artist's percentage-based payout even on a well-attended show. Confirming the comp count is a normal, expected part of a careful settlement, not a sign of distrust."
+          ],
+          "jargon": [
+            { "term": "Settlement", "definition": "The final financial reconciliation and payout meeting held after a show, typically that same night." },
+            { "term": "Gross", "definition": "Total monies received from ticket sales, excluding taxes, outlet, and venue fees, per Pollstar's reporting standard." },
+            { "term": "Comps", "definition": "Complimentary tickets issued for guest list, press, or industry — deducted from gross before payout calculations." }
+          ],
+          "protip": "Bring a calculator (or the tool below) and do your own math before you sit down. Never rely solely on the promoter's numbers — verify independently, every time.",
+          "hospitality_parallel": "This is a nightly version of closing out a billing cycle with a payer — reconcile charges, apply approved deductions, confirm the final number, get it signed.",
+          "citation": "Pollstar, n.d.; Passman, 2019"
+        },
+        {
+          "heading": "Tour Accounting, Reconciliation & the Wrap Report",
+          "body": [
+            "At tour's end, every show settlement, expense receipt, and per diem payout is reconciled into a single wrap report — the document that tells the artist and management whether the tour actually made money. Pollstar's year-end business analyses illustrate the scale this data operates at industry-wide: the 2025 North American live industry reported $5.8 billion in gross, underscoring how standardized and closely tracked settlement reporting has become across the business (Pollstar, 2025).",
+            "At the individual-tour level, the same discipline — clean, itemized, reconciled numbers — is what turns a chaotic month on the road into a legible financial record. A wrap report built entirely at the end of the tour, from a shoebox of accumulated receipts and settlement sheets, is both harder to build accurately and far more prone to disputed or forgotten line items than one built incrementally, show by show, throughout the run.",
+            "This is where the float discipline from Module 8, the per-diem tracking from the same chapter, and the nightly settlement habit from this chapter all converge: a TM who has been reconciling weekly arrives at tour's end with a wrap report that's essentially already written, rather than a research project."
+          ],
+          "jargon": [
+            { "term": "Tour Accounting", "definition": "The end-of-tour or ongoing reconciliation of all income and expenses against the budget." },
+            { "term": "Wrap Report", "definition": "The final tour-end document reconciling every settlement, expense, and per diem against the original budget." }
+          ],
+          "protip": "Reconcile weekly, not just at tour's end. A three-week backlog of gas station receipts is a special kind of misery.",
+          "hospitality_parallel": "Identical discipline to a month-end departmental close — the category labels change, the spreadsheet logic doesn't.",
+          "citation": "Pollstar, 2025"
+        },
+        {
+          "heading": "Reporting the Setlist: ASCAP, BMI & Live Performance Royalties",
+          "body": [
+            "Every performance triggers a second, separate revenue stream that's easy to lose track of at settlement: public performance royalties owed to songwriters through performance rights organizations (PROs) like ASCAP and BMI. Venues pay blanket licensing fees to the PROs for the right to host live music, and those fees are ultimately distributed to writers based on reported setlists — ASCAP's OnStage program and BMI Live both let touring artists submit setlists directly so original songs actually get credited and paid (ASCAP, n.d.; DIY Musician, n.d.).",
+            "This revenue stream is structurally different from everything else covered in this course, because it doesn't depend on negotiating anything with a promoter — the money is already being collected by the venue's blanket license regardless of whether the artist ever claims it. The entire risk is administrative: if the setlist is never reported, the royalty simply gets distributed based on whatever data the PRO does have, which typically favors already-well-tracked, high-volume commercial radio and streaming activity rather than a touring artist's specific live set.",
+            "A TM who treats setlist reporting as part of the nightly wrap routine — alongside settlement and receipts — protects income that otherwise goes uncollected industry-wide. It takes a few minutes per show and requires no negotiation with anyone; it is, in that sense, the purest example in this entire course of money that is simply left on the table by default, recovered only through a small, consistent administrative habit."
+          ],
+          "jargon": [
+            { "term": "Performance Rights Organization (PRO)", "definition": "An organization (ASCAP, BMI, SESAC in the U.S.) that collects licensing fees from venues and distributes royalties to songwriters based on reported performances." },
+            { "term": "Blanket License", "definition": "A single license a venue pays a PRO for the right to host any music in that PRO's catalog, rather than licensing song-by-song." }
+          ],
+          "protip": "Submit setlists the same night as settlement, while the show is still fresh — it takes five minutes and it's real money that otherwise just evaporates.",
+          "hospitality_parallel": "This is the equivalent of making sure every billable service actually gets coded and submitted — the service happened either way, but only the reported version gets paid.",
+          "citation": "ASCAP, n.d.; DIY Musician, n.d."
+        }
+      ],
+      "case_study": {
+        "title": "The Settlement That Didn't Match",
+        "body": [
+          "A TM arrives at settlement having independently calculated an expected band payout of $3,830 based on the versus-deal terms from the signed contract. The promoter's settlement sheet shows $3,180 — a $650 gap — attributed to a 'production overage' line item that wasn't itemized in the original contract's list of approved expenses.",
+          "The promoter is friendly, the show went well, and the venue has more dates available next year. The clock is ticking toward the crew's departure for the next city."
+        ],
+        "discussion_prompt": "How does the TM raise a $650 discrepancy without torching a promoter relationship the tour may need again next year — and what does this chapter, combined with Module 3's discussion of riders, suggest should have been nailed down before the show to prevent this exact gap?"
+      },
+      "key_takeaways": [
+        "Settlement is a verification event, not a formality — a TM should arrive with an independently calculated expected payout and compare it against the promoter's figures.",
+        "Comps are deducted from gross before any percentage-based payout is calculated, making the comp count a normal, expected part of settlement scrutiny.",
+        "A wrap report built incrementally through weekly reconciliation is both more accurate and far less painful than one assembled entirely at tour's end.",
+        "Performance royalties through ASCAP/BMI are collected by venues regardless of whether an artist claims them — setlist reporting is a near-costless habit that recovers otherwise-lost income."
+      ],
+      "references": [
+        "ASCAP. (n.d.). *Why ASCAP Licenses Bars, Restaurants and Music Venues*. ascap.com",
+        "DIY Musician (CD Baby). (n.d.). *How to Collect Your Live Performance Royalties*. diymusician.cdbaby.com",
+        "Passman, D. S. (2019). *All You Need to Know About the Music Business* (10th ed.), Chapter 23: Touring. Simon & Schuster.",
+        "Pollstar. (n.d.). *Box Office Reporting Policy*. pages.pollstar.com/box-office-reporting-policy",
+        "Pollstar. (2025). *2025 Year-End Business Analysis*. news.pollstar.com"
+      ],
+      "lab": {
+        "id": "lab-10",
+        "type": "settlement",
+        "title": "Lab 10: Box Office Settlement Calculator",
+        "instructions": "Run your own numbers before you sit down with the promoter. Never take their math on faith."
+      }
+    }
+  ]
+}
